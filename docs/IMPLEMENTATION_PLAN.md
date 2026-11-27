@@ -62,8 +62,8 @@ A full per-file list will be generated from git into `CONTRIBUTIONS.md` (Phase 1
 |---|---|---|---|
 | 0 | Decisions | Organisation, scope, frameworks, risk appetite | ✅ Done |
 | 1 | Start the repository | Fresh git history; template imported unchanged and verified identical; this plan | ✅ Done |
-| 2 | Attribution | `LICENSE.md` (one added line), `CREDITS.md` (one added row), `NOTICE.md`, new `README.md` | ⏳ Next |
-| 3 | Organisation context | ACME CORP replaced; ISMS policy and roles rewritten for Vardhaka Pay | ⬜ |
+| 2 | Attribution | `LICENSE.md` (one added line), `CREDITS.md` (one added row), `NOTICE.md`, new `README.md` | ✅ Done |
+| 3 | Organisation context | ACME CORP replaced; ISMS policy and roles rewritten for Vardhaka Pay | ⏳ Next |
 | 4 | Risk management | Risk method tuned to the risk appetite; new risk register; actions from risk treatment | ⬜ |
 | 5 | Registers | Assets, suppliers, AI systems, emergency contacts, security feeds | ⬜ |
 | 6 | Policies and procedures | All policies tailored to the stack; key ones rewritten in depth; procedures aligned | ⬜ |
@@ -90,3 +90,4 @@ A full per-file list will be generated from git into `CONTRIBUTIONS.md` (Phase 1
 | Version | Date | Owner | Approver | Changes |
 |---------|------|-------|----------|---------|
 | 1.0 | 2026-11-27 | Satvik Balla | Satvik Balla | Created for Vardhaka Pay: Phase 0 decisions, honesty rules, provenance labels and phases |
+| 1.1 | 2026-11-27 | Satvik Balla | Satvik Balla | Phases 1 and 2 marked done |
