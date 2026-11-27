@@ -1,5 +1,7 @@
 # Statement of Applicability — EN 18286 (AI Act Quality Management System)
 
+> **Not applicable to Vardhaka Pay — kept as template content.** EN 18286 supports the EU AI Act's quality management system for providers of high-risk AI systems placed on the EU market. Vardhaka Pay (fictional) has no EU customers or operations and none of its AI systems is used for credit scoring or other high-risk purposes, so this overlay is not in scope. The content below is the unchanged llm-iso27001 template, kept so the overlay can be adopted if the Company expands to the EU. Applicability is re-checked at each management review.
+
 ## 1. Introduction
 
 **EN 18286:2026** — *Artificial intelligence – Quality management system for EU AI Act regulatory purposes* — specifies a quality management system (QMS) for providers of AI systems, in support of the EU AI Act (Regulation (EU) 2024/1689). Here, "quality" means compliance with the applicable regulatory requirements, including the protection of health, safety and fundamental rights.
@@ -80,3 +82,4 @@ This SoA will be reviewed **annually**, after significant changes to the QMS or 
 | Version | Date | Owner | Approver | Changes |
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | CTO | CEO | Initial version |
+| 1.1 | 2026-11-27 | CTO | CEO | Applicability note added for Vardhaka Pay (not applicable: no EU market, no high-risk AI); content unchanged |

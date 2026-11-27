@@ -1,7 +1,7 @@
 # Data Protection Policy
 
 ## 1. Purpose
-This policy ensures the protection of personal data processed by Vardhaka Pay, in compliance with ISO 27001:2022 (Control A.5.34 — Privacy and protection of PII) and India's **Digital Personal Data Protection Act, 2023** (the "DPDP Act") and **Digital Personal Data Protection Rules, 2025** (the "DPDP Rules"). The detailed legal mapping, with sources, is kept in the India regulatory overlay.
+This policy ensures the protection of personal data processed by Vardhaka Pay, in compliance with ISO 27001:2022 (Control A.5.34 — Privacy and protection of PII) and India's **Digital Personal Data Protection Act, 2023** (the "DPDP Act") and **Digital Personal Data Protection Rules, 2025** (the "DPDP Rules"). The detailed legal mapping, with sources, is kept in the [India regulatory overlay](../india/statement_of_applicability_india.md).
 
 **Transition.** The DPDP Rules were notified on 13 November 2025. Most obligations of Data Fiduciaries apply from **13 May 2027**. Until then, the Information Technology Act, 2000 (section 43A) and the IT (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011 continue to apply; payout bank account details are "sensitive personal data" under those Rules. Vardhaka Pay applies the DPDP requirements now so that it is ready before they become mandatory.
 
@@ -91,3 +91,4 @@ This policy will be reviewed every 12 months or after changes to data protection
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | DPO | ISMS Owner | Initial version |
 | 1.1 | 2026-11-27 | DPO | ISMS Owner | Adapted for Vardhaka Pay from the llm-iso27001 template (6507e6b): GDPR replaced by the DPDP Act 2023 and DPDP Rules 2025; Data Fiduciary and Data Processor roles; consent, notice, minimisation, reasonable security safeguards, storage limitation, Data Principal rights, children's data, data location, breach notification to the Data Protection Board and CERT-In |
+| 1.2 | 2026-11-27 | DPO | ISMS Owner | Link to the India regulatory overlay added |

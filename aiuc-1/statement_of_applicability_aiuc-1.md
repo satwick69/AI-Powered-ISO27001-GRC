@@ -1,5 +1,7 @@
 # Statement of Applicability — AIUC-1 Overlay
 
+> **Not adopted by Vardhaka Pay — kept as template content.** AIUC-1 is a certification standard for AI agents. Vardhaka Pay (fictional) does not operate autonomous AI agents (its AI systems make suggestions that people confirm), so it has not adopted AIUC-1. The content below is the unchanged llm-iso27001 template; adoption would be reconsidered if AI agents are introduced (for example, AI-004 if it ever sends replies without review).
+
 ## 1. Introduction
 
 **AIUC-1** is a certification standard for the security, safety, and reliability of AI agents. It expresses **51 requirements** across **6 principles**. Each requirement decomposes into **1–6 controls** with defined typical evidence — **142 controls** in total, marked either **Core** (evidence must be submitted to pass the requirement) or **Supplemental** (recommended for ambitious organizations or for specific AI use cases).
@@ -394,3 +396,4 @@ Nothing in this document constitutes a claim that the organization is AIUC-1 cer
 | Version | Date | Owner | Approver | Changes |
 |---------|------|-------|----------|---------|
 | 0.1 | TBD | CISO | ISMS Owner | Initial AIUC-1 overlay — control-level delta crosswalk against AIUC-1 July 2026 |
+| 0.2 | 2026-11-27 | CISO | ISMS Owner | Applicability note added for Vardhaka Pay (not adopted: no autonomous AI agents); content unchanged |

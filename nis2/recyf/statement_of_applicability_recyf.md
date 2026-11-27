@@ -1,5 +1,7 @@
 # Statement of Applicability — ReCyF (NIS2) Overlay
 
+> **Not applicable to Vardhaka Pay — kept as template content.** NIS 2 is an EU directive and ReCyF is France's framework for it. Vardhaka Pay (fictional) operates only in India, so it is not in scope. Its Indian equivalents — the CERT-In Directions and the DPDP Act — are covered by the [India regulatory overlay](../../india/statement_of_applicability_india.md). The content below is the unchanged llm-iso27001 template.
+
 ## 1. Introduction
 
 **ReCyF (Référentiel Cyber France)** is the operational cybersecurity framework published by **ANSSI** to help entities meet their obligations under the **NIS 2 Directive** as transposed into French law. It expresses **20 security objectives**, and for each, *acceptable means of compliance*.
@@ -86,3 +88,4 @@ Requirement text and ISO 27001/27002 coverage ratings are sourced from **ANSSI's
 | Version | Date | Owner | Approver | Changes |
 |---------|------|-------|----------|---------|
 | 0.1 | TBD | CISO | ISMS Owner | Initial ReCyF (NIS2) EI overlay scaffold — delta crosswalk |
+| 0.2 | 2026-11-27 | CISO | ISMS Owner | Applicability note added for Vardhaka Pay (not applicable: India-only operations; Indian equivalents in the India overlay); content unchanged |

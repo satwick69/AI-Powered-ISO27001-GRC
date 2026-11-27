@@ -77,7 +77,7 @@ The following issues are considered in defining the scope and objectives of the 
 | Climate change (ISO/IEC 27001:2022/AMD 1:2024) | Relevant: monsoon flooding in Bengaluru can block office access, and extreme weather can affect power and connectivity. Mitigated by remote working capability and multi-zone cloud hosting; assessed in the risk process |
 | Evolving AI governance guidance in India | AI use is governed through ISO 42001 practices so the Company can adapt as guidance develops |
 
-The detailed legal requirements, with official sources, are maintained in the India regulatory overlay.
+The detailed legal requirements, with their sources, are maintained in the [India regulatory overlay](../india/statement_of_applicability_india.md).
 
 ---
 
@@ -311,3 +311,4 @@ This policy will be reviewed every 12 months or following significant changes to
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | ISMS Owner | ISMS Owner | Initial version |
 | 1.1 | 2026-11-27 | ISMS Owner | CEO | Adapted for Vardhaka Pay from the llm-iso27001 template (6507e6b): measurable FY 2026-27 objectives, Indian context and regulations (DPDP Act, CERT-In, RBI flow-down), interested parties, scope with justified exclusions, fictional governance names, Steering Committee, communication plan, ISMS risks and opportunities |
+| 1.2 | 2026-11-27 | ISMS Owner | CEO | Link to the India regulatory overlay added |

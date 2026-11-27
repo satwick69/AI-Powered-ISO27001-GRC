@@ -1,5 +1,7 @@
 # Regulatory Compliance Strategy Policy
 
+> **Not applicable to Vardhaka Pay — kept as template content.** Part of the EN 18286 overlay, which does not apply because Vardhaka Pay (fictional) does not place AI systems on the EU market. The text below is the unchanged llm-iso27001 template.
+
 ## Purpose
 This policy sets the Company's strategy for complying with the regulatory requirements that apply to the AI systems it provides, in alignment with **EN 18286:2026 (Clause 4.4 — Strategy for regulatory compliance)**. It is the high-level approach; the methods and measures for each AI system are recorded in its [technical documentation](../../iso42001/procedures/ai_system_technical_documentation_template.md).
 
@@ -63,3 +65,4 @@ This policy will be reviewed **annually**, when an AI system is added to the sco
 | Version | Date | Owner | Approver | Changes |
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | CTO | CEO | Initial version |
+| 1.1 | 2026-11-27 | CTO | CEO | Applicability note added for Vardhaka Pay (EN 18286 overlay not applicable); content unchanged |

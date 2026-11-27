@@ -42,7 +42,7 @@ Checked on 2026-11-27.
 |--------------------------------------|-------------|-----------|-----------|-----------|
 | CERT-In (Indian Computer Emergency Response Team) — Incident Response Help Desk | Ministry of Electronics and Information Technology, Electronics Niketan, 6, CGO Complex, Lodhi Road, New Delhi 110003 | incident@cert-in.org.in | +91-11-22902657; toll-free +91-1800-11-4949; toll-free fax +91-1800-11-6969 | Report reportable incidents within 6 hours. Source: [CERT-In contact page](https://www.cert-in.org.in/s2cMainServlet?pageid=CONTACTUS) |
 | National Cyber Crime Reporting Portal (Ministry of Home Affairs) | Online complaint | [cybercrime.gov.in](https://cybercrime.gov.in) | 1930 (national cyber fraud helpline) | For payment fraud and cybercrime affecting the Company or merchants; call 1930 quickly for financial fraud |
-| Data Protection Board of India | Digital channel as notified by the Board | — | — | Personal data breach intimation under the DPDP Act. **Channel to be confirmed** by the DPO from official MeitY or Board notices before it is needed (tracked in the India overlay) |
+| Data Protection Board of India | Digital channel as notified by the Board | — | — | Personal data breach intimation under the DPDP Act. **Channel to be confirmed** by the DPO from official MeitY or Board notices before it is needed (ACT-029, [India overlay](../../india/statement_of_applicability_india.md)) |
 | Bengaluru City Police — local police station / cybercrime police | Nearest police station | — | 112 (emergency) | For theft of equipment and physical security incidents |
 
 ---
@@ -53,3 +53,4 @@ Checked on 2026-11-27.
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | COO | ISMS Owner | Initial version |
 | 1.1 | 2026-11-27 | COO | ISMS Owner | Adapted for Vardhaka Pay from the llm-iso27001 template (6507e6b): fictional internal, supplier and client contacts; real Indian authority contacts (CERT-In from its official contact page, National Cyber Crime Reporting Portal, Data Protection Board marked to be confirmed) |
+| 1.2 | 2026-11-27 | COO | ISMS Owner | Data Protection Board entry linked to ACT-029 |

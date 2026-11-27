@@ -20,7 +20,7 @@ This policy applies to all employees, contractors, and third parties with access
 | Telecom Commercial Communications Customer Preference Regulations, 2018 (TRAI) | Rules for commercial SMS sent to merchants |
 | RBI requirements passed down by contract (IT outsourcing directions, storage of payment data in India) | Vardhaka Pay is a technology service provider to RBI-regulated partners |
 
-- The DPO keeps the detailed legal mapping, with sources, in the India regulatory overlay, and watches for changes through the regulator feeds in the [Security Feeds Register](../run/registers/security_feeds_register.md).
+- The DPO keeps the detailed legal mapping, with sources, in the [India regulatory overlay](../india/statement_of_applicability_india.md), and watches for changes through the regulator feeds in the [Security Feeds Register](../run/registers/security_feeds_register.md).
 - Legal advice shall be sought for new or updated regulations.
 
 ### 3.2 Contractual Obligations
@@ -55,3 +55,4 @@ Non-compliance with this policy may result in disciplinary action, up to and inc
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | DPO | ISMS Owner | Initial version |
 | 1.1 | 2026-11-27 | DPO | ISMS Owner | Adapted for Vardhaka Pay from the llm-iso27001 template (6507e6b): GDPR, CCPA and EU AI Act replaced by Indian laws (IT Act, SPDI Rules, CERT-In Directions, DPDP Act and Rules, Companies Act, TRAI commercial SMS rules) and RBI requirements passed down by contract; contractual, IP, records and privacy statements linked to the relevant policies; continuous checks |
+| 1.2 | 2026-11-27 | DPO | ISMS Owner | Link to the India regulatory overlay added |

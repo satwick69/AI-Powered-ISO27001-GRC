@@ -33,7 +33,7 @@ every change for a human to review.
 | Company | Vardhaka Pay Technologies Private Limited — Bengaluru, India, founded 2021, about 85 staff |
 | Business | GST invoicing, payment links and UPI collection through a licensed partner payment aggregator (no card data stored), and AI cash-flow insights for about 12,000 Indian MSMEs |
 | Technology | AWS Mumbai and Hyderabad, Google Workspace with SSO and MFA, GitHub and GitHub Actions, managed MacBooks, an in-house forecasting model and a third-party LLM |
-| Frameworks | ISO 27001 (core), ISO 42001 (AI), India's DPDP Act 2023 and CERT-In Directions 2022 |
+| Frameworks | ISO 27001 (core), ISO 42001 (AI), India's DPDP Act 2023 and CERT-In Directions 2022 ([India overlay](india/statement_of_applicability_india.md)) |
 | Goal | Preparing for ISO 27001 — **not certified** |
 
 The full decisions are recorded in [docs/IMPLEMENTATION_PLAN.md](docs/IMPLEMENTATION_PLAN.md).
@@ -52,7 +52,7 @@ This project is being built in phases. Each phase is reviewed and approved befor
 | 6 Policies, procedures and incident documents (all 26 policies, 9 procedures, 3 incident documents) | ✅ Done |
 | 7 Control mapping (all clauses and 93 Annex A controls assessed: 67 implemented, 26 partial with actions) | ✅ Done |
 | 8 Sample evidence (logs, audit, management review, incidents, supplier reviews — all labelled as illustrative) | ✅ Done |
-| 9 Overlays (ISO 42001, India) | ⬜ Planned |
+| 9 Overlays: ISO 42001 adapted (3 AI impact assessments); new India overlay (CERT-In Directions, DPDP Act and Rules); EU overlays marked not applicable | ✅ Done |
 | 10 Python validation script and GitHub Actions | ⬜ Planned |
 | 11–13 Running the checks, documentation, final validation | ⬜ Planned |
 
@@ -69,11 +69,12 @@ The template's placeholder company (ACME CORP) has been replaced everywhere. The
 | `run/` | Living evidence: registers, logs and records | Template, to be adapted |
 | `checks/` | Compliance checks, one per control where relevant | Template |
 | `statement_of_applicability.md` | Master index of all clauses and 93 Annex A controls | Template, to be adapted |
-| `iso42001/`, `en18286/`, `nis2/`, `aiuc-1/` | Optional overlays for other frameworks | Template |
+| `iso42001/` | ISO 42001 AI management overlay | Template, adapted |
+| `en18286/`, `nis2/`, `aiuc-1/` | EU and AI-agent overlays — not applicable to Vardhaka Pay; kept with an applicability note | Template |
+| `india/` | India regulatory overlay: CERT-In Directions, DPDP Act and Rules, with sources and checks | New |
 | `skills/`, `AGENTS.md`, `plugin.json` | Instructions that let an AI agent operate the ISMS | Template |
 | `docs/` | Implementation plan and project history | New |
 | `NOTICE.md`, `README.md` | Attribution and this overview | New |
-| India overlay (DPDP Act, CERT-In) | Planned — Phase 9 | New |
 | `scripts/validate.py`, `.github/workflows/` | Planned — Phase 10 | New |
 
 ## How to use it
