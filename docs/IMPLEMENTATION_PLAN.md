@@ -75,7 +75,7 @@ A full per-file list will be generated from git into `CONTRIBUTIONS.md` (Phase 1
 | 10 | Validation tooling | `scripts/validate.py` and a GitHub Actions workflow | ✅ Done |
 | 11 | Run the ISMS | Document checks run with the AI agent; results recorded | ✅ Done |
 | 12 | Documentation | `CONTRIBUTIONS.md`, architecture notes, learning guide, interview preparation | ✅ Done |
-| 13 | Final validation and upload | All checks pass; push to GitHub after explicit approval | ⏳ Final validation done; upload awaiting approval |
+| 13 | Final validation and upload | All checks pass; push to GitHub after explicit approval | ✅ Done — published 2026-11-27 with explicit approval; public clone passed 22 checks and 13 tests; first GitHub Actions run succeeded |
 
 ### Pending items carried forward
 
@@ -106,3 +106,4 @@ A full per-file list will be generated from git into `CONTRIBUTIONS.md` (Phase 1
 | 1.1 | 2026-11-27 | Satvik Balla | Satvik Balla | Phases 1 and 2 marked done |
 | 1.2 | 2026-11-27 | Satvik Balla | Satvik Balla | Phase 3 marked done; pending items table added |
 | 1.3 | 2026-11-27 | Satvik Balla | Satvik Balla (pre-publication review) | Phase statuses updated through Phase 13; review pace change recorded; roles of Satvik Balla and the AI agent stated accurately |
+| 1.4 | 2026-11-27 | Satvik Balla | Satvik Balla | Phase 13 marked done after publication and public verification |
