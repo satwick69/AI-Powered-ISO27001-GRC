@@ -1,46 +1,84 @@
 # Data Protection Policy
 
 ## 1. Purpose
-This policy ensures the protection of personal and sensitive data in compliance with ISO 27001:2022 (Control A.5.34) and applicable data protection regulations (e.g., GDPR).
+This policy ensures the protection of personal data processed by Vardhaka Pay, in compliance with ISO 27001:2022 (Control A.5.34 — Privacy and protection of PII) and India's **Digital Personal Data Protection Act, 2023** (the "DPDP Act") and **Digital Personal Data Protection Rules, 2025** (the "DPDP Rules"). The detailed legal mapping, with sources, is kept in the India regulatory overlay.
 
 ## 2. Scope
-This policy applies to all employees, contractors, and third parties who process personal or sensitive data on behalf of the Company.
+This policy applies to all employees, contractors, and third parties who process personal data on behalf of the Company, in any system in the scope of the [ISMS Policy](isms_policy.md).
 
-## 3. Policy Statements
-### 3.1 Data Classification
-Data classification levels and handling requirements are defined in the [Data Classification Policy](data_classification_policy.md). All personal and sensitive data processed by the Company must be classified and handled in accordance with that policy.
+## 3. Our Role Under the DPDP Act
 
-### 3.2 Data Handling
-- **Storage**: Data shall be stored securely using encryption and access controls.
-- **Transmission**: Data shall be encrypted during transmission (e.g., TLS 1.2+).
-- **Retention**: Data shall be retained only for as long as necessary and securely deleted afterward.
+| Personal data | Whose data | Vardhaka Pay's role | Why |
+|---------------|------------|---------------------|-----|
+| Merchant account and contact details, payout bank accounts | Merchant owners and staff | **Data Fiduciary** | Vardhaka Pay decides why and how this data is processed |
+| Employee and candidate data | Staff and job applicants | **Data Fiduciary** | Vardhaka Pay is the employer |
+| Buyer and payer details on merchants' invoices | Merchants' customers | **Data Processor** for the merchant | The merchant decides to invoice their customer; Vardhaka Pay processes the data on the merchant's instructions under its terms of service |
+| Website visitors and marketing leads | Prospects | **Data Fiduciary** | Vardhaka Pay runs its own marketing |
 
-### 3.3 Data Subject Rights
-The Company respects the following rights of data subjects:
-- Right to access, rectify, or erase personal data.
-- Right to restrict or object to processing.
-- Right to data portability.
+Where Vardhaka Pay is a Data Processor, it processes personal data only on the merchant's instructions and supports merchants in meeting their own duties.
 
-### 3.4 Data Breach Notification
-- Data breaches shall be reported to the CISO within 1 hour of discovery.
-- Regulatory authorities and affected individuals shall be notified within 72 hours if required by law.
+## 4. Policy Statements
+### 4.1 Data Classification
+Data classification levels and handling requirements are defined in the [Data Classification Policy](data_classification_policy.md). All personal data is at least **TLP:AMBER**; payout bank account details are **TLP:RED**.
 
-## 4. Roles and Responsibilities
-### 4.1 DPO (Owner)
-- Oversees compliance with data protection regulations.
-- Acts as the point of contact for data subjects and regulatory authorities.
+### 4.2 Lawful Processing, Notice and Consent
+- Personal data is processed only for a lawful purpose, either with the Data Principal's **consent** or for a **legitimate use** permitted by the DPDP Act (for example, employment purposes).
+- When consent is the basis, a clear **notice** in English (and, on request, in other languages listed in the Eighth Schedule to the Constitution) tells the person what data is collected, why, how to withdraw consent and how to complain.
+- Withdrawing consent is as easy as giving it. Marketing messages need separate consent (see the [Roles and Responsibilities Policy](roles_and_responsibilities_policy.md), CMO).
 
-### 4.2 IT Team
-- Implements technical controls for data protection.
+### 4.3 Data Minimisation and Purpose Limitation
+- Collect only the data needed for the stated purpose. For example, the invoice extraction model receives the invoice image but bank account numbers are redacted first (VP-RISK-013).
+- Do not reuse personal data for a new purpose without a new lawful basis.
 
-### 4.3 Employees
-- Comply with data handling procedures and report breaches.
+### 4.4 Reasonable Security Safeguards
+The Company protects personal data with reasonable security safeguards, including:
+- **Storage**: encryption at rest (AWS KMS), field-level encryption for bank account details, and access controls (see the [Cryptography Policy](cryptography_policy.md) and [Access Control Policy](access_control_policy.md)).
+- **Transmission**: encryption in transit (TLS 1.2 or higher).
+- **Monitoring**: access logs that record who accessed personal data, kept for at least one year.
+- **Continuity**: backups so personal data stays available and accurate (see the [Backup Procedure](../procedures/backup_procedure.md)).
+- **Processors**: contracts with every Data Processor that require equivalent safeguards (see the [Supplier Security Policy](supplier_security_policy.md)).
 
-## 5. Compliance
-Non-compliance with this policy may result in disciplinary action, up to and including termination of employment or contracts, and legal penalties.
+### 4.5 Storage Limitation and Erasure
+- Personal data is kept only as long as needed for its purpose or as required by law, as set out in the [Data Retention and Disposal Policy](data_retention_disposal_policy.md), and then erased.
 
-## 6. Review and Updates
-This policy will be reviewed annually or after changes to data protection regulations.
+### 4.6 Rights of Data Principals
+The Company supports these rights of Data Principals under the DPDP Act:
+- Right to **access** a summary of their personal data and how it is processed.
+- Right to **correction, completion, updating and erasure** of their personal data.
+- Right to **grievance redressal**.
+- Right to **nominate** another person to exercise their rights in case of death or incapacity.
+
+Requests are received at `dpo@vardhakapay.example` or in the app, logged in Jira, and answered within **30 days** (an internal target that is within the time limit set by the DPDP Rules).
+
+### 4.7 Children's Data
+Vardhaka Pay's products are for businesses and are not directed at children. If the Company learns it holds a child's personal data without verifiable parental consent, the data is deleted.
+
+### 4.8 Data Location and Transfers
+- Customer personal data and payment data are stored in **India** (AWS Mumbai and Hyderabad).
+- Personal data is not transferred to any country that the Government of India has restricted under the DPDP Act. Any new transfer outside India needs DPO approval.
+
+### 4.9 Personal Data Breach Notification
+- Suspected personal data breaches shall be reported to the CISO **within 1 hour** of discovery (Slack `#security` or the security on-call).
+- The DPO, with the CISO, notifies the **Data Protection Board of India** and **each affected Data Principal** as the DPDP Rules require — an initial intimation without delay and a detailed report within 72 hours of becoming aware of the breach.
+- Where Vardhaka Pay is a Data Processor, it informs the affected merchants without delay so they can meet their own obligations.
+- If the breach is also a reportable cyber incident, CERT-In is notified within 6 hours (see the [Incident Management Policy](incident_management_policy.md)).
+
+## 5. Roles and Responsibilities
+### 5.1 DPO (Owner)
+- Oversees compliance with the DPDP Act and Rules and maintains this policy.
+- Acts as the published contact for Data Principals' questions and grievances and for the Data Protection Board.
+
+### 5.2 CTO and IT Administrator
+- Implement technical controls for data protection.
+
+### 5.3 Employees
+- Comply with data handling procedures and report breaches immediately.
+
+## 6. Compliance
+Non-compliance with this policy may result in disciplinary action, up to and including termination of employment or contracts, and legal penalties. Under the DPDP Act, the Data Protection Board can impose large financial penalties on the Company for failures such as not taking reasonable security safeguards or not notifying a breach.
+
+## 7. Review and Updates
+This policy will be reviewed every 12 months or after changes to data protection law, including as the DPDP Rules come into force in phases.
 
 
 ---
@@ -50,3 +88,4 @@ This policy will be reviewed annually or after changes to data protection regula
 | Version | Date | Owner | Approver | Changes |
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | DPO | ISMS Owner | Initial version |
+| 1.1 | 2026-11-27 | DPO | ISMS Owner | Adapted for Vardhaka Pay from the llm-iso27001 template (6507e6b): GDPR replaced by the DPDP Act 2023 and DPDP Rules 2025; Data Fiduciary and Data Processor roles; consent, notice, minimisation, reasonable security safeguards, storage limitation, Data Principal rights, children's data, data location, breach notification to the Data Protection Board and CERT-In |
