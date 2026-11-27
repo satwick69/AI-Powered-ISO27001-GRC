@@ -114,4 +114,4 @@ This repository is the ISMS of a pretend Indian fintech, **Vardhaka Pay**, writt
 
 | Version | Date | Owner | Approver | Changes |
 |---------|------|-------|----------|---------|
-| 1.0 | 2026-11-27 | Satvik Balla | Satvik Balla | Created: glossary, Indian law summary, AI governance terms, reading order |
+| 1.0 | 2026-11-27 | Satvik Balla | Pending review by Satvik Balla | Created by the AI agent: glossary, Indian law summary, AI governance terms, reading order |

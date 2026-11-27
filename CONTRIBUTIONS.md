@@ -2,11 +2,11 @@
 
 > **Generated file** — do not edit by hand. Run `python scripts/generate_contributions.py`.
 
-This repository started from the open-source template [kriss-b/llm-iso27001](https://github.com/kriss-b/llm-iso27001) (MIT), imported unchanged in the first commit (`231e86a`). Every file is compared with that commit:
+This repository started from the open-source template [kriss-b/llm-iso27001](https://github.com/kriss-b/llm-iso27001) (MIT), imported unchanged in the first commit (`8b827a6`). Every file is compared with that commit:
 
 - **Template** — unchanged original work of the llm-iso27001 contributors.
-- **Adapted** — a template file changed in this project for the fictional company Vardhaka Pay. Its Changelog records what changed; `git diff` against the first commit shows every line.
-- **New** — created in this project by Satvik Balla, with an AI coding agent under their direction (see [NOTICE.md](NOTICE.md)).
+- **Adapted** — a template file changed in this project for the fictional company Vardhaka Pay (by the AI agent, under Satvik Balla's direction). Its Changelog records what changed; `git diff` against the first commit shows every line.
+- **New** — created in this project, directed by Satvik Balla and produced with the AI coding agent Claude Code (see the Roles section of [NOTICE.md](NOTICE.md)).
 
 ## Summary
 
@@ -51,8 +51,8 @@ This repository started from the open-source template [kriss-b/llm-iso27001](htt
 | `CONTRIBUTIONS.md` | New | generated |  |
 | `CREDITS.md` | Adapted | 1 | 0 |
 | `LICENSE.md` | Adapted | 1 | 0 |
-| `NOTICE.md` | New | 47 |  |
-| `README.md` | Adapted | 77 | 163 |
+| `NOTICE.md` | New | 60 |  |
+| `README.md` | Adapted | 110 | 163 |
 | `aiuc-1/statement_of_applicability_aiuc-1.md` | Adapted | 3 | 0 |
 | `checks/a05_05_authorities_contact_check.md` | Template |  |  |
 | `checks/a05_06_special_interest_groups_check.md` | Template |  |  |
@@ -94,10 +94,10 @@ This repository started from the open-source template [kriss-b/llm-iso27001](htt
 | `checks/clause_09_02_internal_audit_check.md` | Template |  |  |
 | `checks/clause_09_03_management_review_check.md` | Template |  |  |
 | `checks/clause_10_02_overdue_actions_check.md` | Template |  |  |
-| `docs/IMPLEMENTATION_PLAN.md` | New | 105 |  |
+| `docs/IMPLEMENTATION_PLAN.md` | New | 108 |  |
 | `docs/architecture.md` | New | 156 |  |
 | `docs/history/PROJECT_PLAN.md` | New | 477 |  |
-| `docs/interview_prep.md` | New | 107 |  |
+| `docs/interview_prep.md` | New | 111 |  |
 | `docs/learning_guide.md` | New | 117 |  |
 | `en18286/policies/regulatory_compliance_strategy_policy.md` | Adapted | 3 | 0 |
 | `en18286/statement_of_applicability_en18286.md` | Adapted | 3 | 0 |
@@ -169,7 +169,7 @@ This repository started from the open-source template [kriss-b/llm-iso27001](htt
 | `run/logs/asset_disposal_log.md` | New | 19 |  |
 | `run/logs/audit_log.md` | Adapted | 13 | 1 |
 | `run/logs/backup_restore_test_log.md` | Adapted | 12 | 2 |
-| `run/logs/compliance_check_log.md` | New | 18 |  |
+| `run/logs/compliance_check_log.md` | New | 19 |  |
 | `run/logs/threat_intel_log.md` | Adapted | 12 | 2 |
 | `run/logs/training_log.md` | Adapted | 12 | 2 |
 | `run/records/ai_impact_assessment_ai_001_cashflow_forecaster.md` | New | 160 |  |
@@ -189,7 +189,7 @@ This repository started from the open-source template [kriss-b/llm-iso27001](htt
 | `run/registers/emergency_contacts_register.md` | Adapted | 26 | 12 |
 | `run/registers/security_feeds_register.md` | Adapted | 18 | 8 |
 | `run/registers/suppliers_register.md` | Adapted | 19 | 2 |
-| `scripts/generate_contributions.py` | New | 124 |  |
+| `scripts/generate_contributions.py` | New | 125 |  |
 | `scripts/isms_validator/__init__.py` | New | 11 |  |
 | `scripts/isms_validator/checks.py` | New | 725 |  |
 | `scripts/isms_validator/markdown.py` | New | 154 |  |

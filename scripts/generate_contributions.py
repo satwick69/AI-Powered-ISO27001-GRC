@@ -68,10 +68,11 @@ def render(root: str, rows, deleted) -> str:
         f"imported unchanged in the first commit (`{root[:7]}`). Every file is compared with that commit:",
         "",
         "- **Template** — unchanged original work of the llm-iso27001 contributors.",
-        "- **Adapted** — a template file changed in this project for the fictional company Vardhaka Pay. "
+        "- **Adapted** — a template file changed in this project for the fictional company Vardhaka Pay "
+        "(by the AI agent, under Satvik Balla's direction). "
         "Its Changelog records what changed; `git diff` against the first commit shows every line.",
-        "- **New** — created in this project by Satvik Balla, with an AI coding agent under their direction "
-        "(see [NOTICE.md](NOTICE.md)).",
+        "- **New** — created in this project, directed by Satvik Balla and produced with the AI coding agent "
+        "Claude Code (see the Roles section of [NOTICE.md](NOTICE.md)).",
         "",
         "## Summary",
         "",

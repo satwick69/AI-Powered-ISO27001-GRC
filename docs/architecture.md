@@ -153,4 +153,4 @@ The documents describe this (fictional) environment:
 
 | Version | Date | Owner | Approver | Changes |
 |---------|------|-------|----------|---------|
-| 1.0 | 2026-11-27 | Satvik Balla | Satvik Balla | Created: architecture, document chain, consistency rules, overlays, automation and fictional system context |
+| 1.0 | 2026-11-27 | Satvik Balla | Pending review by Satvik Balla | Created by the AI agent: architecture, document chain, consistency rules, overlays, automation and fictional system context |

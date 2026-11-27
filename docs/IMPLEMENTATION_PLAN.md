@@ -26,9 +26,11 @@ These rules apply to every phase and every commit.
 4. **Sample evidence is labelled.** Every fictional log entry, record or audit result carries the
    label *"Illustrative sample data — fictional organisation"*.
 5. **No certification claims.** Wording is always "preparing for" or "aligned with", never "certified".
-6. **AI assistance is stated openly.** Commits made with the AI agent carry a `Co-Authored-By` line,
-   and the README explains how the agent was used. All decisions are reviewed and approved by
-   Satvik Balla.
+6. **AI assistance is stated openly.** Every commit carries a `Co-Authored-By` line, and
+   [NOTICE.md](../NOTICE.md) states who did what: Satvik Balla set the goal and rules and made the key
+   decisions; the AI agent (Claude Code) proposed options and did most of the writing, research and
+   coding. Phases 0–3 were reviewed one by one; Phases 4–13 were completed in one run at Satvik Balla's
+   request and reviewed as a whole before publication.
 7. **Legal facts come from official sources.** Indian regulatory requirements (DPDP Act 2023, DPDP
    Rules, CERT-In Directions 2022) are checked against government publications and cited.
 
@@ -54,7 +56,7 @@ A full per-file list will be generated from git into `CONTRIBUTIONS.md` (Phase 1
 | Frameworks | ISO 27001 (core); ISO 42001 (adapt); new India overlay for DPDP Act 2023 and CERT-In Directions 2022; NIS 2, EN 18286 and AIUC-1 kept as template and marked not applicable |
 | Risk appetite | Very low for customer-data breaches, payment integrity and regulatory breaches; moderate for short outages of non-payment features |
 | Extras | Python validation script and a GitHub Actions workflow |
-| Review pace | Stop after every phase for review and approval |
+| Review pace | Phases 0–3: stop after every phase for review and approval. Changed on 2026-11-27 at Satvik Balla's request: Phases 4–13 completed in one run under this plan, followed by a pre-publication review before upload |
 
 ## 4. Phases
 
@@ -103,3 +105,4 @@ A full per-file list will be generated from git into `CONTRIBUTIONS.md` (Phase 1
 | 1.0 | 2026-11-27 | Satvik Balla | Satvik Balla | Created for Vardhaka Pay: Phase 0 decisions, honesty rules, provenance labels and phases |
 | 1.1 | 2026-11-27 | Satvik Balla | Satvik Balla | Phases 1 and 2 marked done |
 | 1.2 | 2026-11-27 | Satvik Balla | Satvik Balla | Phase 3 marked done; pending items table added |
+| 1.3 | 2026-11-27 | Satvik Balla | Satvik Balla (pre-publication review) | Phase statuses updated through Phase 13; review pace change recorded; roles of Satvik Balla and the AI agent stated accurately |

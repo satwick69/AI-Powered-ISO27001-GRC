@@ -3,8 +3,9 @@
 ## Who made what
 
 This repository is an ISMS (Information Security Management System) for **Vardhaka Pay
-Technologies Private Limited**, a **fictional** Indian fintech company. It was built by
-**Satvik Balla**, starting from an open-source template.
+Technologies Private Limited**, a **fictional** Indian fintech company. It is a project directed by
+**Satvik Balla** and produced with the AI coding agent **Claude Code**, starting from an open-source
+template. Section "Roles" below explains exactly who did what.
 
 | Part | Origin | Copyright and licence |
 |---|---|---|
@@ -39,9 +40,21 @@ content, adapted for Vardhaka Pay, or newly created. The labels are explained in
 - This project is not affiliated with or endorsed by ISO, IEC, any regulator, or any company
   or product named in the documents.
 
-## Use of an AI agent
+## Roles: Satvik Balla and the AI agent
 
-The project was built with an AI coding agent (Claude Code), which is also how the
-template is designed to be operated. The agent drafted and edited documents; Satvik Balla
-made the decisions (organisation, scope, risk appetite, control choices), reviewed each phase
-and approved every commit. Commits produced with the agent carry a `Co-Authored-By` line.
+The project was produced with an AI coding agent (Claude Code), which is also how the template is
+designed to be operated. The division of work was:
+
+| Area | Satvik Balla | Claude Code (AI agent) |
+|------|--------------|------------------------|
+| Goal and ground rules | Set the goal (a customised ISMS to present as a portfolio project) and the rules: keep the template's licence and credits, use a fictional organisation, label sample evidence, never claim certification, check legal requirements against official sources | Followed the rules and enforced them with the validation tool |
+| Key decisions (Phase 0) | Chose a fictional Indian fintech; approved the organisation, business model, technology, scope, frameworks and risk appetite proposed by the agent; chose to add the India overlay and the Python tooling | Proposed the organisation (Vardhaka Pay), its context, scope, frameworks and risk appetite |
+| Phases 0–3 (setup, attribution, organisation context) | Reviewed and approved each phase before the next started | Did the work, explained it, and stopped for approval after each phase |
+| Phases 4–13 (risks, registers, policies, procedures, SoA, evidence, overlays, tooling, documentation) | Asked for these phases to be completed in one run under the approved plan; reviewed the finished project as a whole in a pre-publication review and approved specific corrections. A detailed review of every document by Satvik Balla had not yet taken place when this notice was written | Made the detailed choices within the approved plan — the 21 risks, the 93 control assessments, policy and procedure wording, the sample evidence, the Indian legal mapping — and wrote all documents |
+| Code | Requested the validation tool and GitHub Actions | Designed and wrote the Python validation tool, its tests and the workflow |
+| Legal research | Required official sources | Researched the requirements and labelled each row with its verification level; this was not independently checked by Satvik Balla or by a lawyer |
+| Git history | Owns the repository; commits are made under Satvik Balla's Git identity, using GitHub's private (noreply) email address | Every commit carries a `Co-Authored-By: Claude` line |
+
+In short: Satvik Balla directed the project and made the key decisions; Claude Code did most of the
+writing, research and coding. The fictional company's approvals shown in document Changelogs (CEO,
+ISMS Owner, and so on) belong to the fictional organisation, not to real people.

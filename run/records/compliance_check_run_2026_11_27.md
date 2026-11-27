@@ -1,7 +1,7 @@
 # Compliance Check Run — 27 November 2026
 
 > **What is real and what is sample data.** This record reports a **real run** of the checks in this repository,
-> performed on 2026-11-27 by the AI coding agent (Claude Code) and reviewed by Satvik Balla. The ISMS content the
+> performed on 2026-11-27 by the AI coding agent (Claude Code); the results were reported to Satvik Balla. The ISMS content the
 > checks read is **Illustrative sample data — fictional organisation** (Vardhaka Pay). Technical checks that need
 > real systems (AWS accounts, a real domain, security scanners) were **not run**, because Vardhaka Pay's systems do
 > not exist.
@@ -10,7 +10,7 @@
 |-------|---------|
 | Date | 2026-11-27 |
 | Run by | AI agent (Claude Code), following [AGENTS.md](../../AGENTS.md) and [SKILL.md](../../skills/operate-isms/SKILL.md) |
-| Reviewed by | Satvik Balla |
+| Reviewed by | Results reported to Satvik Balla on 2026-11-27; not independently re-run by a person |
 | Automated checks | `python scripts/validate.py --today 2026-11-27` — 22 checks: 22 passed, 0 failed |
 | Agent-run checks | 55 check files in `checks/`, `iso42001/checks/`, `india/checks/` and `nis2/recyf/checks/` |
 | Result | 33 passed, 1 failed, 18 not run (need real systems), 3 not applicable |

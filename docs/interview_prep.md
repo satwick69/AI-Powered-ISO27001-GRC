@@ -6,7 +6,9 @@ How to present and explain this project honestly and confidently.
 
 ## 1. The honest one-line description
 
-> "I built an ISO 27001 information security management system for a fictional Indian fintech, starting from an open-source template, then customised it end to end — risk assessment, 93-control Statement of Applicability, Indian regulatory mapping for CERT-In and the DPDP Act, ISO 42001 AI governance — and wrote a Python tool that validates the whole ISMS in GitHub Actions on every change. I used an AI coding agent to draft and edit documents under my direction, and I reviewed and approved every phase."
+> "I directed an AI coding agent, Claude Code, to turn an open-source ISO 27001 template into a complete ISMS for a fictional Indian fintech — risk assessment, a 93-control Statement of Applicability, Indian regulatory mapping for CERT-In and the DPDP Act, ISO 42001 AI governance — plus a Python tool that validates the whole ISMS in GitHub Actions on every change. I set the goal, the ground rules and the key decisions; the agent did most of the writing and coding; I reviewed the setup phases one by one and the finished project as a whole, and I can explain how every part works."
+
+Only say the last part once it is true: read the key documents (ISMS Policy, risk register, SoA, India overlay, `scripts/isms_validator/checks.py`) before the interview.
 
 Always say three things clearly:
 1. **It started from a template** — [kriss-b/llm-iso27001](https://github.com/kriss-b/llm-iso27001) (MIT). The first commit is the unchanged template; [CONTRIBUTIONS.md](../CONTRIBUTIONS.md) is generated from git and shows exactly what is template, adapted or new.
@@ -85,7 +87,7 @@ It checks every link and cross-reference on every change, proves the SoA and ris
 The sample evidence is frozen at 27 November 2026. The blocking job evaluates consistency as of that date, so a passing build stays passing; the weekly informational job uses the real date to show what would become overdue — continuous monitoring.
 
 **How did you use AI, and how did you keep control of it?**
-The project's idea is an ISMS that an AI agent can operate. I set the decisions (organisation, scope, appetite, frameworks), approved each phase, and required verification: legal facts checked against official texts where possible, every claim labelled with its source, an automated validator, and git history showing every change. Commits made with the agent carry a Co-Authored-By line.
+The project's idea is an ISMS that an AI agent can operate. I set the goal and the ground rules (template credit, fictional organisation, labelled evidence, no certification claims, official legal sources) and approved the key decisions the agent proposed — organisation, scope, frameworks, risk appetite. I reviewed the first phases one by one; for the later phases I let the agent work through the approved plan and then reviewed the finished project as a whole. Controls on the AI's work: legal facts labelled with how they were verified, an automated validator, and git history showing every change. Every commit carries a Co-Authored-By line, and NOTICE.md sets out who did what.
 
 **What would you do next in a real company?**
 Run the 18 technical checks against real systems in CI with read-only credentials, connect evidence to the tools where it lives (Jira, AWS Config), get legal review of the India overlay, and prepare for a Stage 1 certification audit.
@@ -96,6 +98,7 @@ Run the 18 technical checks against real systems in CI with read-only credential
 
 - Don't say the company or its audits are real, or that anything is certified.
 - Don't say you wrote the template's original documents — say you adapted them, and point to CONTRIBUTIONS.md.
+- Don't say you personally wrote the documents or the Python code — say you directed an AI agent to produce them, reviewed them, and can explain them.
 - Don't present legal rows marked "Secondary" or "Not verified" as checked against the official text.
 
 ---
@@ -104,4 +107,5 @@ Run the 18 technical checks against real systems in CI with read-only credential
 
 | Version | Date | Owner | Approver | Changes |
 |---------|------|-------|----------|---------|
-| 1.0 | 2026-11-27 | Satvik Balla | Satvik Balla | Created: honest pitch, 2-minute walkthrough, demo script, likely questions and answers |
+| 1.0 | 2026-11-27 | Satvik Balla | Pending review by Satvik Balla | Created by the AI agent: honest pitch, 2-minute walkthrough, demo script, likely questions and answers |
+| 1.1 | 2026-11-27 | Satvik Balla | Satvik Balla (pre-publication review) | Pitch and answers corrected to describe the roles of Satvik Balla and the AI agent accurately |
