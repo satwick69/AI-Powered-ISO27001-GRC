@@ -94,7 +94,7 @@ This repository started from the open-source template [kriss-b/llm-iso27001](htt
 | `checks/clause_09_02_internal_audit_check.md` | Template |  |  |
 | `checks/clause_09_03_management_review_check.md` | Template |  |  |
 | `checks/clause_10_02_overdue_actions_check.md` | Template |  |  |
-| `docs/IMPLEMENTATION_PLAN.md` | New | 108 |  |
+| `docs/IMPLEMENTATION_PLAN.md` | New | 109 |  |
 | `docs/architecture.md` | New | 156 |  |
 | `docs/history/PROJECT_PLAN.md` | New | 477 |  |
 | `docs/interview_prep.md` | New | 111 |  |
