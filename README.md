@@ -47,7 +47,8 @@ This project is being built in phases. Each phase is reviewed and approved befor
 | 0–1 Decisions, repository, template import | ✅ Done |
 | 2 Attribution (this README, NOTICE, LICENSE, CREDITS) | ✅ Done |
 | 3 Organisation context (ISMS policy, roles, company name everywhere) | ✅ Done |
-| 4–9 Risks, registers, policies, control mapping, sample evidence, overlays | ⬜ Planned |
+| 4 Risk management (appetite, method, 21 risks, treatment actions) | ✅ Done |
+| 5–9 Registers, policies, control mapping, sample evidence, overlays | ⬜ Planned |
 | 10 Python validation script and GitHub Actions | ⬜ Planned |
 | 11–13 Running the checks, documentation, final validation | ⬜ Planned |
 

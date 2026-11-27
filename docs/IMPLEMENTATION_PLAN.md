@@ -64,8 +64,8 @@ A full per-file list will be generated from git into `CONTRIBUTIONS.md` (Phase 1
 | 1 | Start the repository | Fresh git history; template imported unchanged and verified identical; this plan | ✅ Done |
 | 2 | Attribution | `LICENSE.md` (one added line), `CREDITS.md` (one added row), `NOTICE.md`, new `README.md` | ✅ Done |
 | 3 | Organisation context | ACME CORP replaced; ISMS policy and roles rewritten for Vardhaka Pay | ✅ Done |
-| 4 | Risk management | Risk method tuned to the risk appetite; new risk register; actions from risk treatment | ⏳ Next |
-| 5 | Registers | Assets, suppliers, AI systems, emergency contacts, security feeds | ⬜ |
+| 4 | Risk management | Risk method tuned to the risk appetite; new risk register; actions from risk treatment | ✅ Done |
+| 5 | Registers | Assets, suppliers, AI systems, emergency contacts, security feeds | ⏳ Next |
 | 6 | Policies and procedures | All policies tailored to the stack; key ones rewritten in depth; procedures aligned | ⬜ |
 | 7 | Control mapping | All 93 Annex A controls assessed in the Statement of Applicability | ⬜ |
 | 8 | Evidence examples | Sample log entries and records (incident, management review, internal audit, supplier review) | ⬜ |
