@@ -31,6 +31,9 @@ Statuses: `Open` | `In progress` | `Closed`
 | ACT-017 | Risk treatment | Train the Security Engineer as CISO deputy and move security runbooks into git | ISMS Owner | 2027-03-31 | In progress | VP-RISK-017 |
 | ACT-018 | Risk treatment | Buy cyber insurance covering incident response, notification and liability costs | COO | 2027-03-31 | Open | VP-RISK-019 |
 | ACT-019 | Risk treatment | Automate deletion of closed merchant accounts' personal data according to the retention schedule | DPO | 2027-03-31 | Open | VP-RISK-020 |
+| ACT-020 | Other | Apply TLP classification labels to Google Drive documents using Drive labels, starting with Finance, Legal and Customer Success | CISO | 2027-02-28 | Open | Gap found in the SoA assessment (A.5.13) |
+| ACT-021 | Other | Turn on Google Workspace data loss prevention rules for PAN, Aadhaar and bank account numbers in email and Drive sharing | CISO | 2027-03-31 | Open | Gap found in the SoA assessment (A.8.12) |
+| ACT-022 | Other | Complete the rollout of DNS-based web filtering to all laptops through Jamf | IT Administrator | 2026-12-31 | In progress | Gap found in the SoA assessment (A.8.23) |
 
 ---
 
@@ -40,3 +43,4 @@ Statuses: `Open` | `In progress` | `Closed`
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | ISMS Owner | CEO | Initial version |
 | 1.1 | 2026-11-27 | ISMS Owner | CEO | Adapted for Vardhaka Pay from the llm-iso27001 template (6507e6b): status values defined; 19 risk treatment actions from the FY 2026-27 risk assessment added (sample data) |
+| 1.2 | 2026-11-27 | ISMS Owner | CEO | Three actions added from the SoA gap assessment (ACT-020 to ACT-022) |

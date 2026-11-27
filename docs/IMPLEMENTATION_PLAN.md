@@ -67,8 +67,8 @@ A full per-file list will be generated from git into `CONTRIBUTIONS.md` (Phase 1
 | 4 | Risk management | Risk method tuned to the risk appetite; new risk register; actions from risk treatment | ✅ Done |
 | 5 | Registers | Assets, suppliers, AI systems, emergency contacts, security feeds | ✅ Done |
 | 6 | Policies and procedures | All policies tailored to the stack; key ones rewritten in depth; procedures aligned | ✅ Done |
-| 7 | Control mapping | All 93 Annex A controls assessed in the Statement of Applicability | ⏳ Next |
-| 8 | Evidence examples | Sample log entries and records (incident, management review, internal audit, supplier review) | ⬜ |
+| 7 | Control mapping | All 93 Annex A controls assessed in the Statement of Applicability | ✅ Done |
+| 8 | Evidence examples | Sample log entries and records (incident, management review, internal audit, supplier review) | ⏳ Next |
 | 9 | Overlays | ISO 42001 adapted; India overlay (DPDP Act, CERT-In); other overlays marked not applicable | ⬜ |
 | 10 | Validation tooling | `scripts/validate.py` and a GitHub Actions workflow | ⬜ |
 | 11 | Run the ISMS | Document checks run with the AI agent; results recorded | ⬜ |

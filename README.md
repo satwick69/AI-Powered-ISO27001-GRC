@@ -50,7 +50,8 @@ This project is being built in phases. Each phase is reviewed and approved befor
 | 4 Risk management (appetite, method, 21 risks, treatment actions) | ✅ Done |
 | 5 Registers (assets, suppliers, AI systems, emergency contacts, security feeds) | ✅ Done |
 | 6 Policies, procedures and incident documents (all 26 policies, 9 procedures, 3 incident documents) | ✅ Done |
-| 7–9 Control mapping, sample evidence, overlays | ⬜ Planned |
+| 7 Control mapping (all clauses and 93 Annex A controls assessed: 67 implemented, 26 partial with actions) | ✅ Done |
+| 8–9 Sample evidence, overlays | ⬜ Planned |
 | 10 Python validation script and GitHub Actions | ⬜ Planned |
 | 11–13 Running the checks, documentation, final validation | ⬜ Planned |
 
