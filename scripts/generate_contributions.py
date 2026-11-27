@@ -114,7 +114,8 @@ def main() -> int:
             return 1
         print(f"{OUTPUT} is up to date")
         return 0
-    target.write_text(content, encoding="utf-8", newline="\n")
+    with target.open("w", encoding="utf-8", newline="\n") as handle:  # newline= works on Python 3.9
+        handle.write(content)
     print(f"wrote {OUTPUT}")
     return 0
 

@@ -189,7 +189,7 @@ This repository started from the open-source template [kriss-b/llm-iso27001](htt
 | `run/registers/emergency_contacts_register.md` | Adapted | 26 | 12 |
 | `run/registers/security_feeds_register.md` | Adapted | 18 | 8 |
 | `run/registers/suppliers_register.md` | Adapted | 19 | 2 |
-| `scripts/generate_contributions.py` | New | 123 |  |
+| `scripts/generate_contributions.py` | New | 124 |  |
 | `scripts/isms_validator/__init__.py` | New | 11 |  |
 | `scripts/isms_validator/checks.py` | New | 725 |  |
 | `scripts/isms_validator/markdown.py` | New | 154 |  |
