@@ -2,6 +2,7 @@
 
 | Project | License | Use |
 |---|---|---|
+| [llm-iso27001](https://github.com/kriss-b/llm-iso27001) | MIT | Template for this whole repository, imported unchanged at upstream commit `6507e6b` (first commit of this repository) and then adapted for the fictional organisation Vardhaka Pay — see [NOTICE.md](NOTICE.md) |
 | [prowler](https://github.com/prowler-cloud/prowler) | Apache-2.0 | Authenticated public cloud storage check referenced in `checks/a05_23_public_cloud_storage_check.md` |
 | [cloud_enum](https://github.com/initstring/cloud_enum) | MIT | External cloud storage exposure check referenced in `checks/a05_23_cloud_storage_exposure_check.md` |
 | [ciso-assistant-community](https://github.com/intuitem/ciso-assistant-community) | AGPL-3.0 | Control descriptions in `statement_of_applicability.md` and `iso42001/statement_of_applicability_iso42001.md` sourced verbatim from their ISO 27001-2022 and ISO 42001-2023 YAML files |
