@@ -97,7 +97,11 @@ Summary of key security metrics for the review period.
 | Number of security incidents | | | ↑ / → / ↓ | |
 | Mean time to detect incidents | | | ↑ / → / ↓ | |
 | Mean time to resolve incidents | | | ↑ / → / ↓ | |
-| Patch compliance rate (critical patches within 30 days) | ≥ 95% | | ↑ / → / ↓ | |
+| Patch compliance rate (critical vulnerabilities on internet-facing systems fixed within 7 days) | ≥ 95% | | ↑ / → / ↓ | |
+| Reportable incidents reported to CERT-In within 6 hours | 100% | | ↑ / → / ↓ | |
+| Phishing simulation click rate | < 5% | | ↑ / → / ↓ | |
+| *Vardhaka Collect* monthly availability | ≥ 99.9% | | ↑ / → / ↓ | |
+| AI systems with a completed impact assessment | 100% | | ↑ / → / ↓ | |
 | Security awareness training completion rate | 100% | | ↑ / → / ↓ | |
 | Access rights reviews completed on time | 100% | | ↑ / → / ↓ | |
 | Supplier security reviews completed | 100% | | ↑ / → / ↓ | |
@@ -145,7 +149,8 @@ Summary of relevant feedback received from interested parties during the review 
 | Interested Party | Feedback / Requirement | Impact on ISMS | Action Required |
 |-----------------|----------------------|----------------|-----------------|
 | Customers | | | |
-| Regulators | | | |
+| Regulators (CERT-In, Data Protection Board) | | | |
+| Payment aggregator and partner bank | | | |
 | Suppliers | | | |
 | Employees | | | |
 | Certification body | | | |
@@ -224,3 +229,4 @@ Summary of actions agreed during this review.
 | Version | Date | Owner | Approver | Changes |
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | ISMS Owner | ISMS Owner | Initial version |
+| 1.1 | 2026-11-27 | ISMS Owner | ISMS Owner | Adapted for Vardhaka Pay from the llm-iso27001 template (6507e6b): metrics aligned with the FY 2026-27 objectives (7-day critical patching, CERT-In 6-hour reporting, phishing click rate, Collect availability, AI impact assessments); payment partners and Indian regulators as interested parties |

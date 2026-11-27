@@ -18,7 +18,7 @@ The Company may disclose certain confidential information to the Recipient in co
 "Confidential Information" means any information disclosed by the Company to the Recipient, in any form (written, oral, electronic, or visual), that is designated as confidential or that reasonably should be understood to be confidential given the nature of the information and circumstances of disclosure. This includes, without limitation:
 
 - Business plans, strategies, and financial data.
-- Customer data, user accounts, and personal data.
+- Customer data, user accounts, and personal data, including merchants' bank account details and their customers' personal data.
 - Source code, technical architecture, and system designs.
 - Security policies, procedures, and vulnerability information.
 - Intellectual property and proprietary processes.
@@ -68,7 +68,7 @@ Upon request by the Company, or upon termination of the relationship between the
 
 ## 6. Duration
 
-The obligations under this Agreement shall remain in force for the duration of the relationship between the parties and for a period of **[3 / 5] years** thereafter, unless the Confidential Information qualifies as a trade secret, in which case obligations shall survive indefinitely.
+The obligations under this Agreement shall remain in force for the duration of the relationship between the parties and for a period of **5 years** thereafter (obligations relating to personal data and credentials continue for as long as the Recipient holds such data), unless the Confidential Information qualifies as a trade secret, in which case obligations shall survive indefinitely.
 
 ---
 
@@ -111,3 +111,4 @@ This Agreement constitutes the entire agreement between the parties with respect
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | CPO | ISMS Owner | Initial version |
 | 1.1 | 2026-11-27 | CPO | ISMS Owner | Adapted for Vardhaka Pay from the llm-iso27001 template (6507e6b): Company party, Indian governing law and Bengaluru jurisdiction |
+| 1.2 | 2026-11-27 | CPO | ISMS Owner | Personal data examples specific to Vardhaka Pay; 5-year survival period chosen, with continuing obligations for personal data and credentials |
