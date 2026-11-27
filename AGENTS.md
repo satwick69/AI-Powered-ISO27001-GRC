@@ -12,6 +12,8 @@
 
 **Meet people where they work.** If tickets, tasks, evidence, etc. already live in Jira, Confluence, Monday, OpenProject, GitHub Issues, etc., act there directly rather than making people adopt a separate system for the ISMS — but log the action here so git stays the audit trail.
 
+**Validate before committing.** Run `python scripts/validate.py` (add `--today 2026-11-27` to evaluate the sample evidence as of its date) and fix every failure before committing. The same checks run in GitHub Actions on every push.
+
 **Git is the audit trail.** Every change to any document must be committed and pushed immediately. Commit messages should describe what changed and why. Never batch unrelated changes into a single commit.
 
 **File naming.** The suffix describes the document type: `_policy` (rules and requirements), `_procedure` (step-by-step instructions), `_plan` (operational playbook for a specific scenario), `_template` (blank form to be filled in), `_log` (append-only history of past events), `_register` (current state of a set of entities), `_check` (automated verification that a control is operating as required). A filled-in template is a **record**, named by its subject and kept in `run/records/`. The types chain: **policy** (rules) → **procedure** or **plan** (how) → **template** (what to write down) → **record** (the filled instance) → **register** or **log** (the index).

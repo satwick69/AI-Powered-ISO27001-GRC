@@ -72,8 +72,8 @@ A full per-file list will be generated from git into `CONTRIBUTIONS.md` (Phase 1
 | 9 | Overlays | ISO 42001 adapted; India overlay (DPDP Act, CERT-In); other overlays marked not applicable | ✅ Done |
 | 10 | Validation tooling | `scripts/validate.py` and a GitHub Actions workflow | ✅ Done |
 | 11 | Run the ISMS | Document checks run with the AI agent; results recorded | ✅ Done |
-| 12 | Documentation | `CONTRIBUTIONS.md`, architecture notes, learning guide | ⏳ Next |
-| 13 | Final validation and upload | All checks pass; push to GitHub after explicit approval | ⬜ |
+| 12 | Documentation | `CONTRIBUTIONS.md`, architecture notes, learning guide, interview preparation | ✅ Done |
+| 13 | Final validation and upload | All checks pass; push to GitHub after explicit approval | ⏳ Final validation done; upload awaiting approval |
 
 ### Pending items carried forward
 

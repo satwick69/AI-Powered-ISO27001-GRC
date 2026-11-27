@@ -33,4 +33,8 @@ executable verifications. Each reads its requirement from a policy or
 procedure — never hard-coded — and returns pass/fail. Run a check by reading
 its instructions and executing them against the real environment.
 
+Mechanical checks (links, SoA and risk register consistency, evidence
+freshness, licence and provenance) are automated: run
+`python scripts/validate.py` before committing.
+
 See `AGENTS.md` at the repository root for the full operating rules.
