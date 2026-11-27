@@ -5,6 +5,8 @@
 **Reported by**: Platform Engineer
 **Contact**: security@vardhakapay.example
 
+> **Template worked example (from llm-iso27001), kept for reference.** It is not a Vardhaka Pay incident and is not listed in the incidents log; its follow-up action (ACT-EXAMPLE-014) is not tracked. For Vardhaka Pay sample incidents, see `run/records/inc_2026_*.md`.
+>
 > Worked example. Completed instance of [incident_report_template.md](../../../incidents/incident_report_template.md), indexed from [incidents_log.md](../../../incidents/incidents_log.md).
 
 ---

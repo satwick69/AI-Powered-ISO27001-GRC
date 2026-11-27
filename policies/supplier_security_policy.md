@@ -38,11 +38,11 @@ All supplier agreements shall include clauses addressing:
 - Information security requirements and responsibility to protect Company data.
 - Data protection and confidentiality, and prohibition on sharing data with third parties without written consent. Where the supplier is a **Data Processor** under the DPDP Act, a valid contract defining its processing on Vardhaka Pay's behalf (section 8(2) of the DPDP Act).
 - Incident reporting **without undue delay**, and in any case within **24 hours** of discovery; **within 6 hours** for critical suppliers, so that Vardhaka Pay can meet the CERT-In 6-hour reporting deadline.
-- The Company's right to audit supplier security practices annually or as needed.
+- The Company's right to audit supplier security practices annually or as needed. Hyperscale providers that do not allow individual customer audits (for example AWS, Google, GitHub) may instead provide current independent assurance reports (ISO 27001 certificate, SOC 2 Type 2) covering the services used.
 - Data location (India for TLP:AMBER and TLP:RED data) and log retention that supports CERT-In requests.
 - Compliance with applicable laws and standards.
 - Prohibition on using AI systems to process Company data without explicit written consent.
-- **For AI suppliers**: no training on Company data without consent, data retention limits, documentation of the AI system (model cards or equivalent), notification of significant model changes, and AI-specific audit rights.
+- **For AI suppliers**: no training on Company data without consent, data retention limits, documentation of the AI system (model cards or equivalent), notification of significant model changes (or the ability to pin a model version), and AI-specific audit rights or independent assurance reports that cover the AI service. These terms are recorded in the supplier review.
 
 ---
 
@@ -88,3 +88,4 @@ Non-compliance with this policy may result in termination of supplier contracts 
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | COO | ISMS Owner | Initial version |
 | 1.1 | 2026-11-27 | COO | ISMS Owner | Adapted for Vardhaka Pay from the llm-iso27001 template (6507e6b): supplier tiers, India data location, DPDP Data Processor contracts, 6-hour incident notice for critical suppliers (CERT-In), AI supplier terms and audit rights, explicit 12-month review frequency, ICT supply chain, exit plans |
+| 1.2 | 2026-11-27 | COO | ISMS Owner | Independent assurance reports accepted instead of individual audits for hyperscale providers; model version pinning accepted as notice of model changes |

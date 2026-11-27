@@ -11,7 +11,6 @@ Statuses: `Open` | `In progress` | `Closed`
 
 | Action ID | Source | Description | Owner | Due date | Status | Notes |
 |-----------|--------|-------------|-------|----------|--------|-------|
-| ACT-EXAMPLE-014 | Incident | Load-test configuration changes before release | CTO | 2026-10-31 | Open | From [INC-EXAMPLE-001](../records/examples/inc_example_001_incident_report.md) |
 | ACT-001 | Risk treatment | Add device binding, login rate limiting and anomaly alerts to merchant login | CTO | 2027-01-31 | In progress | VP-RISK-001 |
 | ACT-002 | Risk treatment | Require two-person verification and a 24-hour cooling period for payout bank account changes, with an alert to the merchant | COO | 2026-12-31 | In progress | VP-RISK-002 |
 | ACT-003 | Risk treatment | Turn on S3 Block Public Access for the whole AWS organisation and continuous configuration checks (AWS Config) | CTO | 2026-12-15 | In progress | VP-RISK-003 |
@@ -34,6 +33,11 @@ Statuses: `Open` | `In progress` | `Closed`
 | ACT-020 | Other | Apply TLP classification labels to Google Drive documents using Drive labels, starting with Finance, Legal and Customer Success | CISO | 2027-02-28 | Open | Gap found in the SoA assessment (A.5.13) |
 | ACT-021 | Other | Turn on Google Workspace data loss prevention rules for PAN, Aadhaar and bank account numbers in email and Drive sharing | CISO | 2027-03-31 | Open | Gap found in the SoA assessment (A.8.12) |
 | ACT-022 | Other | Complete the rollout of DNS-based web filtering to all laptops through Jamf | IT Administrator | 2026-12-31 | In progress | Gap found in the SoA assessment (A.8.23) |
+| ACT-023 | Other | Rebuild database indexes in parallel during restores so a full restore meets the 4-hour RTO | CTO | 2026-08-31 | Closed | From the restore test of 2026-06-19; closed 2026-09-22 after a successful re-test |
+| ACT-024 | Internal audit | Write the access review scope (all systems, including Bitwarden shared vaults) into the review checklist and verify it in the January 2027 review | CTO | 2027-01-19 | In progress | Minor nonconformity IA-2026-01 in the [internal audit](../records/internal_audit_2026_10.md) |
+| ACT-025 | Management review | Commission an independent internal ISMS audit for FY 2026-27 | ISMS Owner | 2026-10-31 | Closed | Decided at the [management review](../records/management_review_2026_05.md); audit held 2026-10-19 to 21 |
+| ACT-026 | Incident | Send new-device login alerts to merchants' registered email address | CTO | 2026-09-15 | Closed | From [INC-2026-002](../records/inc_2026_002_merchant_account_takeover.md); released 2026-09-12 |
+| ACT-027 | Internal audit | Automate ISMS consistency checks (links, SoA–risk alignment, evidence dates) so they run on every change | CISO | 2026-12-31 | In progress | Observation IA-2026-03 in the [internal audit](../records/internal_audit_2026_10.md) |
 
 ---
 
@@ -44,3 +48,4 @@ Statuses: `Open` | `In progress` | `Closed`
 | 1.0 | TBD | ISMS Owner | CEO | Initial version |
 | 1.1 | 2026-11-27 | ISMS Owner | CEO | Adapted for Vardhaka Pay from the llm-iso27001 template (6507e6b): status values defined; 19 risk treatment actions from the FY 2026-27 risk assessment added (sample data) |
 | 1.2 | 2026-11-27 | ISMS Owner | CEO | Three actions added from the SoA gap assessment (ACT-020 to ACT-022) |
+| 1.3 | 2026-11-27 | ISMS Owner | CEO | Actions from the restore test, internal audit, management review and incidents added (ACT-023 to ACT-027); the template's example action removed together with the template's example incident |

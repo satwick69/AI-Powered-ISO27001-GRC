@@ -68,8 +68,8 @@ A full per-file list will be generated from git into `CONTRIBUTIONS.md` (Phase 1
 | 5 | Registers | Assets, suppliers, AI systems, emergency contacts, security feeds | ✅ Done |
 | 6 | Policies and procedures | All policies tailored to the stack; key ones rewritten in depth; procedures aligned | ✅ Done |
 | 7 | Control mapping | All 93 Annex A controls assessed in the Statement of Applicability | ✅ Done |
-| 8 | Evidence examples | Sample log entries and records (incident, management review, internal audit, supplier review) | ⏳ Next |
-| 9 | Overlays | ISO 42001 adapted; India overlay (DPDP Act, CERT-In); other overlays marked not applicable | ⬜ |
+| 8 | Evidence examples | Sample log entries and records (incident, management review, internal audit, supplier review) | ✅ Done |
+| 9 | Overlays | ISO 42001 adapted; India overlay (DPDP Act, CERT-In); other overlays marked not applicable | ⏳ Next |
 | 10 | Validation tooling | `scripts/validate.py` and a GitHub Actions workflow | ⬜ |
 | 11 | Run the ISMS | Document checks run with the AI agent; results recorded | ⬜ |
 | 12 | Documentation | `CONTRIBUTIONS.md`, architecture notes, learning guide | ⬜ |
@@ -82,7 +82,7 @@ A full per-file list will be generated from git into `CONTRIBUTIONS.md` (Phase 1
 | Link the ISMS Policy's "India regulatory overlay" sentence to the overlay once it exists | Phase 3 | Phase 9 |
 | ~~Align procedure thresholds (patch SLA, backup tests, training deadline) with the FY 2026-27 objectives in the ISMS Policy~~ ✅ resolved | Phase 3 | Phase 6 |
 | Fully adapt the AIMS Policy (only the company name was changed) | Phase 3 | Phase 9 |
-| Rewrite the example incident report as labelled sample data (only the email domain was changed) | Phase 3 | Phase 8 |
+| ~~Rewrite the example incident report as labelled sample data~~ ✅ resolved: template example kept as a labelled reference; Vardhaka Pay sample incidents added | Phase 3 | Phase 8 |
 | Complete AI impact assessments for AI-001 to AI-003 and link them from the AI systems register | Phase 5 | Phase 9 |
 | Confirm the Data Protection Board's breach-intimation channel from an official source | Phase 5 | Phase 9 |
 
