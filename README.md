@@ -46,11 +46,12 @@ This project is being built in phases. Each phase is reviewed and approved befor
 |---|---|
 | 0–1 Decisions, repository, template import | ✅ Done |
 | 2 Attribution (this README, NOTICE, LICENSE, CREDITS) | ✅ Done |
-| 3–9 Organisation context, risks, registers, policies, control mapping, sample evidence, overlays | ⬜ Planned |
+| 3 Organisation context (ISMS policy, roles, company name everywhere) | ✅ Done |
+| 4–9 Risks, registers, policies, control mapping, sample evidence, overlays | ⬜ Planned |
 | 10 Python validation script and GitHub Actions | ⬜ Planned |
 | 11–13 Running the checks, documentation, final validation | ⬜ Planned |
 
-Until Phase 3 is complete, most documents still describe the template's placeholder company, **ACME CORP**.
+The template's placeholder company (ACME CORP) has been replaced everywhere. The [ISMS Policy](policies/isms_policy.md) and [Roles and Responsibilities Policy](policies/roles_and_responsibilities_policy.md) are fully written for Vardhaka Pay; the other documents are adapted in later phases.
 
 ## Repository structure
 

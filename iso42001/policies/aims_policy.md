@@ -1,7 +1,7 @@
 # AI Management System (AIMS) Policy
 
 ## 1. Purpose
-This document defines the overarching policy governing the AI Management System (AIMS) of **ACME CORP**. It serves as the master policy for responsible AI, providing the framework within which all other AI-related policies, procedures, and controls operate.
+This document defines the overarching policy governing the AI Management System (AIMS) of **Vardhaka Pay Technologies Private Limited** ("Vardhaka Pay"). It serves as the master policy for responsible AI, providing the framework within which all other AI-related policies, procedures, and controls operate.
 
 This policy is aligned with **ISO 42001:2023 (Clauses 4, 5, 6, 8, 9 and 10)** and supports the Company's commitment to developing, deploying, and using AI systems in a responsible, transparent, and accountable manner.
 
@@ -9,7 +9,7 @@ This policy is aligned with **ISO 42001:2023 (Clauses 4, 5, 6, 8, 9 and 10)** an
 
 ## 2. Introduction & Objectives
 
-ACME CORP is committed to establishing, implementing, maintaining, and continually improving its AIMS in accordance with ISO 42001:2023.
+Vardhaka Pay is committed to establishing, implementing, maintaining, and continually improving its AIMS in accordance with ISO 42001:2023.
 
 The following are the AI management objectives for the current annual period. They take into account the results of the AI risk assessment and AI system impact assessments, and are reviewed and updated at each management review.
 
@@ -24,7 +24,7 @@ The following are the AI management objectives for the current annual period. Th
 
 ## 3. Context of the Organisation
 
-ACME CORP develops and operates AI-powered products and services, including systems that interact with customers and process sensitive data. The Company uses and integrates third-party foundation models and AI services as part of its product offerings.
+Vardhaka Pay develops and operates AI-powered products and services, including systems that interact with customers and process sensitive data. The Company uses and integrates third-party foundation models and AI services as part of its product offerings.
 
 The AIMS has been designed to reflect the Company's size, AI maturity, and operational context, balancing AI governance requirements with business agility.
 
@@ -257,3 +257,4 @@ This policy will be reviewed annually or following significant changes to the or
 | Version | Date | Owner | Approver | Changes |
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | CTO | CEO | Initial version |
+| 1.1 | 2026-11-27 | CTO | CEO | Organisation name changed from the template placeholder to Vardhaka Pay; full adaptation for Vardhaka Pay is planned in Phase 9 |

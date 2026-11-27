@@ -3,7 +3,7 @@
 **Incident ID**: INC-EXAMPLE-001
 **Date of Report**: 2026-09-03
 **Reported by**: Platform Engineer
-**Contact**: security@acme.example
+**Contact**: security@vardhakapay.example
 
 > Worked example. Completed instance of [incident_report_template.md](../../../incidents/incident_report_template.md), indexed from [incidents_log.md](../../../incidents/incidents_log.md).
 

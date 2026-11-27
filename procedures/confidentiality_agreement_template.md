@@ -2,7 +2,7 @@
 
 This Confidentiality and Non-Disclosure Agreement (the "Agreement") is entered into as of **[DATE]** between:
 
-- **ACME CORP**, a company registered under the laws of **[JURISDICTION]**, with its registered office at **[ADDRESS]** (the "Company"); and
+- **Vardhaka Pay Technologies Private Limited**, a company incorporated under the Companies Act, 2013 (India), with its registered office at **[REGISTERED OFFICE ADDRESS], Bengaluru, Karnataka** (the "Company"); and
 - **[FULL NAME / COMPANY NAME]**, residing at / registered at **[ADDRESS]** (the "Recipient").
 
 ---
@@ -86,7 +86,7 @@ The Recipient acknowledges that a breach of this Agreement may cause irreparable
 
 ## 9. Governing Law
 
-This Agreement shall be governed by and construed in accordance with the laws of **[JURISDICTION]**. Any disputes arising under this Agreement shall be subject to the exclusive jurisdiction of the courts of **[JURISDICTION]**.
+This Agreement shall be governed by and construed in accordance with the laws of **India**. Any disputes arising under this Agreement shall be subject to the exclusive jurisdiction of the courts at **Bengaluru, Karnataka**.
 
 ---
 
@@ -110,3 +110,4 @@ This Agreement constitutes the entire agreement between the parties with respect
 | Version | Date | Owner | Approver | Changes |
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | CPO | ISMS Owner | Initial version |
+| 1.1 | 2026-11-27 | CPO | ISMS Owner | Adapted for Vardhaka Pay from the llm-iso27001 template (6507e6b): Company party, Indian governing law and Bengaluru jurisdiction |

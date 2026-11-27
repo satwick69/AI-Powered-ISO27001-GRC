@@ -63,8 +63,8 @@ A full per-file list will be generated from git into `CONTRIBUTIONS.md` (Phase 1
 | 0 | Decisions | Organisation, scope, frameworks, risk appetite | ✅ Done |
 | 1 | Start the repository | Fresh git history; template imported unchanged and verified identical; this plan | ✅ Done |
 | 2 | Attribution | `LICENSE.md` (one added line), `CREDITS.md` (one added row), `NOTICE.md`, new `README.md` | ✅ Done |
-| 3 | Organisation context | ACME CORP replaced; ISMS policy and roles rewritten for Vardhaka Pay | ⏳ Next |
-| 4 | Risk management | Risk method tuned to the risk appetite; new risk register; actions from risk treatment | ⬜ |
+| 3 | Organisation context | ACME CORP replaced; ISMS policy and roles rewritten for Vardhaka Pay | ✅ Done |
+| 4 | Risk management | Risk method tuned to the risk appetite; new risk register; actions from risk treatment | ⏳ Next |
 | 5 | Registers | Assets, suppliers, AI systems, emergency contacts, security feeds | ⬜ |
 | 6 | Policies and procedures | All policies tailored to the stack; key ones rewritten in depth; procedures aligned | ⬜ |
 | 7 | Control mapping | All 93 Annex A controls assessed in the Statement of Applicability | ⬜ |
@@ -74,6 +74,15 @@ A full per-file list will be generated from git into `CONTRIBUTIONS.md` (Phase 1
 | 11 | Run the ISMS | Document checks run with the AI agent; results recorded | ⬜ |
 | 12 | Documentation | `CONTRIBUTIONS.md`, architecture notes, learning guide | ⬜ |
 | 13 | Final validation and upload | All checks pass; push to GitHub after explicit approval | ⬜ |
+
+### Pending items carried forward
+
+| Item | Raised in | Resolve in |
+|---|---|---|
+| Link the ISMS Policy's "India regulatory overlay" sentence to the overlay once it exists | Phase 3 | Phase 9 |
+| Align procedure thresholds (patch SLA, backup tests, training deadline) with the FY 2026-27 objectives in the ISMS Policy | Phase 3 | Phase 6 |
+| Fully adapt the AIMS Policy (only the company name was changed) | Phase 3 | Phase 9 |
+| Rewrite the example incident report as labelled sample data (only the email domain was changed) | Phase 3 | Phase 8 |
 
 ## 5. Validation (run at the end of every phase)
 
@@ -91,3 +100,4 @@ A full per-file list will be generated from git into `CONTRIBUTIONS.md` (Phase 1
 |---------|------|-------|----------|---------|
 | 1.0 | 2026-11-27 | Satvik Balla | Satvik Balla | Created for Vardhaka Pay: Phase 0 decisions, honesty rules, provenance labels and phases |
 | 1.1 | 2026-11-27 | Satvik Balla | Satvik Balla | Phases 1 and 2 marked done |
+| 1.2 | 2026-11-27 | Satvik Balla | Satvik Balla | Phase 3 marked done; pending items table added |
