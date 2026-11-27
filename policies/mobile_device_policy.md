@@ -1,42 +1,48 @@
 # Mobile Device and Teleworking Policy
 
 ## 1. Purpose
-This policy establishes guidelines for the secure use of **mobile devices** and **teleworking** to protect information assets and ensure compliance with **ISO 27001:2022 (Controls A.8.1 — User endpoint devices, and A.6.7 — Remote working)**.
+This policy establishes guidelines for the secure use of **mobile devices** and **teleworking** at Vardhaka Pay to protect information assets and ensure compliance with **ISO 27001:2022 (Controls A.8.1 — User endpoint devices, A.6.7 — Remote working, and A.7.9 — Security of assets off-premises)**.
 
 ---
 
 ## 2. Scope
 This policy applies to:
 - All employees, contractors, and third-party suppliers.
-- All mobile devices (e.g., laptops, smartphones, tablets) used to access Company systems or data.
-- All teleworking arrangements, including remote work and work-from-home.
+- All devices used to access Company systems or data: Company MacBooks and personal smartphones used for work apps.
+- All teleworking arrangements, including working from home under the Company's hybrid model.
 
 ---
 
 ## 3. Policy Statements
-### 3.1 Mobile Device Security
-- **Device Encryption**: All mobile devices shall be encrypted (e.g., BitLocker, FileVault).
-- **Authentication**: Devices shall be protected with strong passwords, PINs, or biometric authentication.
-- **Lost or Stolen Devices**: Report lost or stolen devices to the IT Team **immediately**.
-- **Software Updates**: Install security updates and patches within **7 days** of release.
+### 3.1 Company Laptops
+- **Managed devices only**: Company data is accessed only from Company MacBooks enrolled in **Jamf**. Google Workspace context-aware access blocks unmanaged computers.
+- **Device Encryption**: FileVault full-disk encryption is enforced by Jamf; the recovery key is escrowed in Jamf.
+- **Authentication**: Devices shall be protected with a strong password and Touch ID, with automatic screen lock (see the [Clear Desk Policy](clear_desk_policy.md)).
+- **Endpoint protection**: the EDR agent and macOS firewall must stay enabled.
+- **Software Updates**: macOS and browser security updates shall be installed within **14 days** of release (within 7 days for actively exploited vulnerabilities); Jamf enforces deadlines and reports non-compliant devices.
+- **Lost or Stolen Devices**: Report to the IT Administrator or Slack `#security` **immediately**; the device is locked and wiped remotely through Jamf, and a police report is filed for theft.
 - **Prohibited Actions**:
-  - Rooting or jailbreaking devices.
-  - Installing unauthorized software.
-  - Connecting to unsecured public Wi-Fi networks without a VPN.
+  - Disabling MDM, FileVault, the firewall or EDR.
+  - Installing software outside the Jamf Self Service catalogue without approval.
+  - Letting family members or others use the Company laptop.
 
-### 3.2 Teleworking Security
-- **Secure Connection**: Use a **Company-approved VPN** to access internal systems.
-- **Work Environment**: Ensure a secure and private workspace (e.g., locked room, no unauthorized access).
-- **Data Protection**: Store sensitive data only on Company-approved systems (e.g., cloud storage, encrypted drives).
-- **Printing**: Avoid printing sensitive documents at home. If necessary, securely dispose of printed materials.
+### 3.2 Personal Smartphones (BYOD)
+- Personal smartphones may be used **only** for Slack, Google Workspace (Gmail, Calendar, Drive) and MFA apps.
+- **Registration**: Phones must be enrolled through **Android Work Profile** or **iOS User Enrollment**, which keeps Company apps and data in a separate, managed container. The Company cannot see or wipe personal data.
+- **Requirements**: a supported OS version, screen lock, and no rooting or jailbreaking (checked at enrolment and continuously).
+- **Company Rights**: The Company may remove the work container and Company data if the phone is lost, stolen, or the person leaves.
+- Customer data shall not be downloaded or screenshotted on personal phones, and the internal admin panel and AWS console are not available on phones.
 
-### 3.3 Bring Your Own Device (BYOD)
-- **BYOD Registration**: Employees shall register personal devices with the IT Team before accessing Company systems.
-- **Company Rights**: The Company reserves the right to wipe Company data from personal devices if lost or stolen.
-- **Separation of Data**: Use separate profiles or containers for personal and Company data.
+### 3.3 Teleworking Security
+- **Secure Connection**: All Company services are reached through SSO with MFA over encrypted connections; no VPN is needed. Home Wi-Fi must use WPA2 or WPA3 with a non-default password.
+- **Public places**: Public Wi-Fi may be used because all traffic is encrypted, but customer data must not be viewed where others can see the screen (privacy screens are provided to Customer Success staff).
+- **Work Environment**: Ensure a private workspace for calls involving customer data; lock the screen when stepping away.
+- **Data Protection**: Store data only in Company systems (Google Drive, GitHub, the product); never on personal computers or USB drives.
+- **Printing**: Do not print customer data at home.
+- **Travel**: Keep laptops in hand luggage and never leave them unattended in vehicles.
 
 ### 3.4 Monitoring and Compliance
-- The Company reserves the right to monitor mobile devices and teleworking activities for security purposes.
+- Jamf reports each laptop's encryption, update and security status; non-compliant laptops lose access to Company data until fixed.
 - Non-compliance with this policy may result in revocation of mobile device or teleworking privileges.
 
 ---
@@ -51,3 +57,4 @@ Non-compliance with this policy may result in disciplinary action, up to and inc
 | Version | Date | Owner | Approver | Changes |
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | CTO | ISMS Owner | Initial version |
+| 1.1 | 2026-11-27 | CTO | ISMS Owner | Adapted for Vardhaka Pay from the llm-iso27001 template (6507e6b): Jamf-managed MacBooks only, FileVault and EDR, 14-day update deadline aligned with operations security, BYOD limited to work profiles for Slack and Google, VPN replaced by SSO with managed devices, public-place and travel rules, compliance-based access |
