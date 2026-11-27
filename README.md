@@ -54,7 +54,8 @@ This project is being built in phases. Each phase is reviewed and approved befor
 | 8 Sample evidence (logs, audit, management review, incidents, supplier reviews — all labelled as illustrative) | ✅ Done |
 | 9 Overlays: ISO 42001 adapted (3 AI impact assessments); new India overlay (CERT-In Directions, DPDP Act and Rules); EU overlays marked not applicable | ✅ Done |
 | 10 Python validation tool (22 checks, 13 unit tests) and GitHub Actions | ✅ Done |
-| 11–13 Running the checks, documentation, final validation | ⬜ Planned |
+| 11 ISMS operated: all 55 checks run by the AI agent (33 pass, 1 honest fail, 18 need real systems, 3 not applicable) | ✅ Done |
+| 12–13 Documentation, final validation | ⬜ Planned |
 
 The template's placeholder company (ACME CORP) has been replaced everywhere. The [ISMS Policy](policies/isms_policy.md) and [Roles and Responsibilities Policy](policies/roles_and_responsibilities_policy.md) are fully written for Vardhaka Pay; the other documents are adapted in later phases.
 
