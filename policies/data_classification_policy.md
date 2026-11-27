@@ -22,10 +22,10 @@ All information assets shall be assigned one of the following classification lev
 
 | **Level** | **Definition** | **Examples** |
 |-----------|---------------|--------------|
-| **TLP:CLEAR** | Information approved for unlimited disclosure. | Marketing materials, public website content. |
-| **TLP:GREEN** | Information that may be shared within the organization and its trusted peer community, but not via publicly accessible channels. | Internal procedures, meeting notes, org charts. |
-| **TLP:AMBER** | Sensitive information limited to the organization and, on a need-to-know basis, its clients. Use **TLP:AMBER+STRICT** to restrict to the organization only, excluding clients. | Customer data, contracts, financial reports, HR records, prompt logs, AI evaluation datasets. |
-| **TLP:RED** | Highly sensitive information restricted to named individual recipients only. | Encryption keys, credentials, audit findings, personal health data, proprietary fine-tuned model weights. |
+| **TLP:CLEAR** | Information approved for unlimited disclosure. | Website content, published app store listings, public API documentation, press releases. |
+| **TLP:GREEN** | Information that may be shared within the organization and its trusted peer community, but not via publicly accessible channels. | ISMS policies and procedures, internal meeting notes, org charts, Jira tickets without customer data. |
+| **TLP:AMBER** | Sensitive information limited to the organization and, on a need-to-know basis, its clients. Use **TLP:AMBER+STRICT** to restrict to the organization only, excluding clients. | Merchant account and contact data, buyer details on invoices, payment status data, uploaded invoice files, logs, contracts, financial reports, AI prompt logs and evaluation datasets. Use **TLP:AMBER+STRICT** for source code, HR records and the forecasting model's training data. |
+| **TLP:RED** | Highly sensitive information restricted to named individual recipients only. | Merchant payout bank account details, encryption keys, credentials and API secrets, unresolved security vulnerabilities and audit findings, incident investigation material. |
 
 ### 3.2 Classification Responsibilities
 - All information assets shall be classified at the time of creation or acquisition.
@@ -50,7 +50,11 @@ All information assets shall be assigned one of the following classification lev
 - Information may be reclassified or declassified when its sensitivity changes (e.g., upon contract expiry or public release).
 - Reclassification shall be approved by the asset owner and documented.
 
-### 3.6 Third-Party Sharing
+### 3.6 Personal Data
+- All personal data is classified **TLP:AMBER** or higher. Payout bank account details are **TLP:RED** because they are financial information and "sensitive personal data" under the IT (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011, and because misuse could divert merchants' money.
+- Personal data handling also follows the [Data Protection Policy](data_protection_policy.md).
+
+### 3.7 Third-Party Sharing
 - Information shared with third parties shall be classified before sharing.
 - Third parties shall be informed of the classification and required handling obligations.
 - TLP:AMBER and TLP:RED information shall only be shared under a signed NDA or equivalent contractual protection.
@@ -67,3 +71,4 @@ Non-compliance with this policy may result in disciplinary action, up to and inc
 | Version | Date | Owner | Approver | Changes |
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | CISO | ISMS Owner | Initial version |
+| 1.1 | 2026-11-27 | CISO | ISMS Owner | Adapted for Vardhaka Pay from the llm-iso27001 template (6507e6b): TLP scheme kept; examples replaced with Vardhaka Pay data types; payout bank accounts classified TLP:RED; new personal data section |

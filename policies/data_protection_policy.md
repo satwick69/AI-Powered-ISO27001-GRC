@@ -3,6 +3,8 @@
 ## 1. Purpose
 This policy ensures the protection of personal data processed by Vardhaka Pay, in compliance with ISO 27001:2022 (Control A.5.34 — Privacy and protection of PII) and India's **Digital Personal Data Protection Act, 2023** (the "DPDP Act") and **Digital Personal Data Protection Rules, 2025** (the "DPDP Rules"). The detailed legal mapping, with sources, is kept in the India regulatory overlay.
 
+**Transition.** The DPDP Rules were notified on 13 November 2025. Most obligations of Data Fiduciaries apply from **13 May 2027**. Until then, the Information Technology Act, 2000 (section 43A) and the IT (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011 continue to apply; payout bank account details are "sensitive personal data" under those Rules. Vardhaka Pay applies the DPDP requirements now so that it is ready before they become mandatory.
+
 ## 2. Scope
 This policy applies to all employees, contractors, and third parties who process personal data on behalf of the Company, in any system in the scope of the [ISMS Policy](isms_policy.md).
 
@@ -34,7 +36,7 @@ Data classification levels and handling requirements are defined in the [Data Cl
 The Company protects personal data with reasonable security safeguards, including:
 - **Storage**: encryption at rest (AWS KMS), field-level encryption for bank account details, and access controls (see the [Cryptography Policy](cryptography_policy.md) and [Access Control Policy](access_control_policy.md)).
 - **Transmission**: encryption in transit (TLS 1.2 or higher).
-- **Monitoring**: access logs that record who accessed personal data, kept for at least one year.
+- **Monitoring**: access logs that record who accessed personal data, kept for at least one year (DPDP Rules, Rule 8(3)).
 - **Continuity**: backups so personal data stays available and accurate (see the [Backup Procedure](../procedures/backup_procedure.md)).
 - **Processors**: contracts with every Data Processor that require equivalent safeguards (see the [Supplier Security Policy](supplier_security_policy.md)).
 
@@ -48,7 +50,7 @@ The Company supports these rights of Data Principals under the DPDP Act:
 - Right to **grievance redressal**.
 - Right to **nominate** another person to exercise their rights in case of death or incapacity.
 
-Requests are received at `dpo@vardhakapay.example` or in the app, logged in Jira, and answered within **30 days** (an internal target that is within the time limit set by the DPDP Rules).
+Requests are received at `dpo@vardhakapay.example` or in the app, logged in Jira, and answered within **30 days** (an internal target, well within the DPDP Rules' maximum of 90 days for resolving grievances). The business contact details of the person who answers Data Principals' questions (the DPO) are published in the app and on the website, as required by section 8(9) of the DPDP Act.
 
 ### 4.7 Children's Data
 Vardhaka Pay's products are for businesses and are not directed at children. If the Company learns it holds a child's personal data without verifiable parental consent, the data is deleted.
@@ -75,7 +77,7 @@ Vardhaka Pay's products are for businesses and are not directed at children. If 
 - Comply with data handling procedures and report breaches immediately.
 
 ## 6. Compliance
-Non-compliance with this policy may result in disciplinary action, up to and including termination of employment or contracts, and legal penalties. Under the DPDP Act, the Data Protection Board can impose large financial penalties on the Company for failures such as not taking reasonable security safeguards or not notifying a breach.
+Non-compliance with this policy may result in disciplinary action, up to and including termination of employment or contracts, and legal penalties. Under the Schedule to the DPDP Act, the Data Protection Board can impose penalties of up to ₹250 crore for failing to take reasonable security safeguards and up to ₹200 crore for failing to notify a personal data breach.
 
 ## 7. Review and Updates
 This policy will be reviewed every 12 months or after changes to data protection law, including as the DPDP Rules come into force in phases.
