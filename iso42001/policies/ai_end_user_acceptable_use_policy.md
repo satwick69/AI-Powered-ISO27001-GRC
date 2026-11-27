@@ -17,7 +17,7 @@ Staff use of AI tools for Company work is governed by the [Acceptable Use Policy
 ## Policy Statements
 
 ### Permitted Use
-- AI systems shall be used for their documented intended purpose, within the limits published for the system.
+- AI systems shall be used for their documented intended purpose, within the limits published for the system. For Vardhaka Pay these are: *Vardhaka Insights* cash-flow forecasts (planning guidance only, not financial advice or a credit assessment) and invoice data extraction (suggestions that the merchant must check and confirm before saving).
 - Any other use requires prior written approval from the Company.
 
 ### Prohibited Use
@@ -34,7 +34,7 @@ Users shall not:
 - The user remains accountable for any decision taken or content published on the basis of an output.
 
 ### Reporting and Enforcement
-- Harmful outputs, safety concerns, and suspected vulnerabilities shall be reported without delay, via the contact route given in the system's user information.
+- Harmful outputs, safety concerns, and suspected vulnerabilities shall be reported without delay, via the contact route given in the system's user information: the in-app link "Report a problem with AI suggestions" or `ai-feedback@vardhakapay.example`. Security vulnerabilities can also be reported to `security@vardhakapay.example`.
 - The Company may rate-limit, suspend, or terminate access where this policy is breached or where continued use presents a risk to users, third parties, or the system.
 
 ---
@@ -49,3 +49,4 @@ This policy will be reviewed **annually** or after significant changes to the Co
 | Version | Date | Owner | Approver | Changes |
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | CTO | CEO | Initial version |
+| 1.1 | 2026-11-27 | CTO | CEO | Adapted for Vardhaka Pay from the llm-iso27001 template (6507e6b): intended purposes of Vardhaka Insights features and the reporting routes |

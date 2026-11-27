@@ -25,7 +25,7 @@
 6. **Audit and compliance** — AWS does not allow individual customer audits; it provides independent assurance reports (ISO 27001, SOC 2) through AWS Artifact, which the [Supplier Security Policy](../../policies/supplier_security_policy.md) accepts for hyperscale providers.
 7. **AI usage** — ☑ Yes: Amazon Bedrock is used to run a third-party LLM for invoice extraction.
    - Is Vardhaka Pay data used to train or improve models? ☑ No — according to the Bedrock documentation reviewed, prompts and outputs are not used to train models and are not shared with the model providers. Contractual confirmation tracked in ACT-013.
-   - AI system documentation provided? ☑ Yes — the model provider's model card and Bedrock service documentation are kept with the [AI System Technical Documentation](../../iso42001/procedures/ai_system_technical_documentation_template.md) for AI-002.
+   - AI system documentation provided? ☑ Yes — the model provider's model card and Bedrock service documentation are referenced in the [impact assessment for AI-002](ai_impact_assessment_ai_002_invoice_extractor.md).
    - AI-specific audit rights and notice of model changes? ☑ Covered by independent assurance reports that include Amazon Bedrock, and by model versioning: Vardhaka Pay pins a model version and changes it only through its own change process.
 
 ## Assessment Summary

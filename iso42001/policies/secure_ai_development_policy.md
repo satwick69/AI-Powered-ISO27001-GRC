@@ -35,11 +35,13 @@ This policy applies to:
 ### 3.4 Data Classification and Protection
 - All data used in AI systems shall be classified in accordance with the **[Data Classification Policy](../../policies/data_classification_policy.md)**.
 - TLP:RED and TLP:AMBER data shall not be used in training without explicit approval from the CTO and CISO.
-- Personal data used in AI systems shall comply with applicable data protection regulations, including GDPR and the EU AI Act.
+- Personal data used in AI systems shall comply with applicable data protection law — in India, the DPDP Act, 2023 and DPDP Rules, 2025 (see the [Data Protection Policy](../../policies/data_protection_policy.md)). Bank account numbers are redacted before invoice images are sent to the third-party LLM.
+- Customer data shall not be used to train or fine-tune models without a documented lawful basis and DPO approval; the in-house forecasting model (AI-001) is trained only on each merchant's own aggregated invoice and payment history.
 
 ### 3.5 Model Evaluation and Testing
 - AI models shall be evaluated against defined performance, fairness, and safety metrics before deployment.
-- Adversarial testing (e.g., prompt injection, edge cases, out-of-distribution inputs) shall be conducted before release.
+- Adversarial testing (e.g., prompt injection hidden in uploaded documents, edge cases such as handwritten or low-resolution invoices, out-of-distribution inputs) shall be conducted before release, following the OWASP Top 10 for LLM Applications.
+- LLM outputs shall be validated against a strict schema and deterministic rules (for example, the GSTIN checksum) before they are shown to users.
 - Evaluation results shall be documented and reviewed by the CTO prior to deployment approval.
 
 ### 3.6 Deployment and Change Management
@@ -70,6 +72,9 @@ This policy applies to:
 - Oversee the implementation and enforcement of this policy.
 - Approve AI system deployments and decommissioning decisions.
 
+### 4.1a Head of Data & AI
+- Run impact assessments, evaluations and monitoring for each AI system, and keep the [AI Systems Register](../../run/registers/ai_systems_register.md) current.
+
 ### 4.2 AI/ML Developers
 - Follow responsible AI development standards and participate in AI safety training.
 - Document data provenance, model evaluation results, and known limitations.
@@ -99,3 +104,4 @@ This policy will be reviewed **annually** or after significant changes to AI sys
 | Version | Date | Owner | Approver | Changes |
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | CTO | CEO | Initial version |
+| 1.1 | 2026-11-27 | CTO | CEO | Adapted for Vardhaka Pay from the llm-iso27001 template (6507e6b): GDPR and EU AI Act replaced by the DPDP Act and Rules; redaction of bank accounts; rule for training on customer data; document-borne prompt injection and invoice edge cases; schema and GSTIN checksum validation; Head of Data & AI role |
