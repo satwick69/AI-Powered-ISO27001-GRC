@@ -34,7 +34,7 @@ content, adapted for Vardhaka Pay, or newly created. The labels are explained in
 - **Vardhaka Pay does not exist.** Any resemblance to a real company is unintended.
 - All evidence in this repository — log entries, incident records, audit results, review
   records — is **illustrative sample data** and is labelled as such.
-- **Nothing here is ISO 27001 certified**, and no certification is claimed. ISO 27001
+- **The ISMS is not ISO 27001 certified** (nor ISO 42001 certified), and no certification is claimed. ISO 27001
   certification can only be granted by an accredited certification body after an external audit.
 - This project is not affiliated with or endorsed by ISO, IEC, any regulator, or any company
   or product named in the documents.

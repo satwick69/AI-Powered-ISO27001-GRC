@@ -37,7 +37,7 @@ Statuses: `Open` | `In progress` | `Closed`
 | ACT-024 | Internal audit | Write the access review scope (all systems, including Bitwarden shared vaults) into the review checklist and verify it in the January 2027 review | CTO | 2027-01-19 | In progress | Minor nonconformity IA-2026-01 in the [internal audit](../records/internal_audit_2026_10.md) |
 | ACT-025 | Management review | Commission an independent internal ISMS audit for FY 2026-27 | ISMS Owner | 2026-10-31 | Closed | Decided at the [management review](../records/management_review_2026_05.md); audit held 2026-10-19 to 21 |
 | ACT-026 | Incident | Send new-device login alerts to merchants' registered email address | CTO | 2026-09-15 | Closed | From [INC-2026-002](../records/inc_2026_002_merchant_account_takeover.md); released 2026-09-12 |
-| ACT-027 | Internal audit | Automate ISMS consistency checks (links, SoA–risk alignment, evidence dates) so they run on every change | CISO | 2026-12-31 | In progress | Observation IA-2026-03 in the [internal audit](../records/internal_audit_2026_10.md) |
+| ACT-027 | Internal audit | Automate ISMS consistency checks (links, SoA–risk alignment, evidence dates) so they run on every change | CISO | 2026-12-31 | Closed | Observation IA-2026-03 in the [internal audit](../records/internal_audit_2026_10.md). Closed 2026-11-27: [scripts/validate.py](../../scripts/validate.py) runs 22 checks in GitHub Actions on every change |
 | ACT-028 | Other | Complete the AI system technical documentation for AI-002 using the ISO 42001 technical documentation template | Head of Data & AI | 2027-01-31 | Open | Gap found in the ISO 42001 SoA assessment (A.6.2.7) |
 | ACT-029 | Other | Confirm the Data Protection Board's breach-intimation channel, check the privacy notice against the final DPDP Rules, and have Indian counsel review the India overlay | DPO | 2027-03-31 | Open | Open items in the [India overlay](../../india/statement_of_applicability_india.md); due before the DPDP obligations start on 13 May 2027 |
 
@@ -53,3 +53,4 @@ Statuses: `Open` | `In progress` | `Closed`
 | 1.3 | 2026-11-27 | ISMS Owner | CEO | Actions from the restore test, internal audit, management review and incidents added (ACT-023 to ACT-027); the template's example action removed together with the template's example incident |
 | 1.4 | 2026-11-27 | ISMS Owner | CEO | ACT-028 added from the ISO 42001 SoA assessment |
 | 1.5 | 2026-11-27 | ISMS Owner | CEO | ACT-029 added from the India regulatory overlay |
+| 1.6 | 2026-11-27 | ISMS Owner | CEO | ACT-027 closed: automated validation in place |

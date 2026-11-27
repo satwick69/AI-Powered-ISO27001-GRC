@@ -176,3 +176,4 @@
 | Version | Date | Owner | Approver | Changes |
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | CTO | CEO | Initial version |
+| 1.1 | 2026-11-27 | CTO | CEO | Reviewed for Vardhaka Pay: structure kept unchanged; used for impact assessments AIA-2026-001 to AIA-2026-003 |

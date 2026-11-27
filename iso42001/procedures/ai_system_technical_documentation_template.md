@@ -128,3 +128,4 @@
 | Version | Date | Owner | Approver | Changes |
 |---------|------|-------|----------|---------|
 | 1.0 | TBD | CTO | CEO | Initial version |
+| 1.1 | 2026-11-27 | CTO | CEO | Reviewed for Vardhaka Pay: structure kept unchanged (EU AI Act Annex IV fields retained for completeness); first use planned for AI-002 (ACT-028) |

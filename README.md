@@ -53,7 +53,7 @@ This project is being built in phases. Each phase is reviewed and approved befor
 | 7 Control mapping (all clauses and 93 Annex A controls assessed: 67 implemented, 26 partial with actions) | ✅ Done |
 | 8 Sample evidence (logs, audit, management review, incidents, supplier reviews — all labelled as illustrative) | ✅ Done |
 | 9 Overlays: ISO 42001 adapted (3 AI impact assessments); new India overlay (CERT-In Directions, DPDP Act and Rules); EU overlays marked not applicable | ✅ Done |
-| 10 Python validation script and GitHub Actions | ⬜ Planned |
+| 10 Python validation tool (22 checks, 13 unit tests) and GitHub Actions | ✅ Done |
 | 11–13 Running the checks, documentation, final validation | ⬜ Planned |
 
 The template's placeholder company (ACME CORP) has been replaced everywhere. The [ISMS Policy](policies/isms_policy.md) and [Roles and Responsibilities Policy](policies/roles_and_responsibilities_policy.md) are fully written for Vardhaka Pay; the other documents are adapted in later phases.
@@ -75,7 +75,7 @@ The template's placeholder company (ACME CORP) has been replaced everywhere. The
 | `skills/`, `AGENTS.md`, `plugin.json` | Instructions that let an AI agent operate the ISMS | Template |
 | `docs/` | Implementation plan and project history | New |
 | `NOTICE.md`, `README.md` | Attribution and this overview | New |
-| `scripts/validate.py`, `.github/workflows/` | Planned — Phase 10 | New |
+| `scripts/`, `tests/`, `.github/workflows/` | Python validation tool, its unit tests, and the GitHub Actions workflow | New |
 
 ## How to use it
 

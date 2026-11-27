@@ -41,7 +41,7 @@ This policy applies to all employees, contractors, and third parties with access
 
 ### 3.6 Audits and Assessments
 - Internal audits and an independent review shall be conducted annually to verify compliance, as defined in the [Audit Policy](audit_policy.md).
-- Compliance with security policies is also checked continuously by the automated and agent-run checks in the `checks/` directory.
+- Compliance with security policies is also checked continuously: [scripts/validate.py](../scripts/validate.py) runs automated consistency and evidence checks in GitHub Actions on every change, and the agent-run checks in the `checks/` directory are run by the AI agent.
 - Audit findings shall be addressed within the timelines in the Audit Policy.
 
 ## 4. Compliance
@@ -56,3 +56,4 @@ Non-compliance with this policy may result in disciplinary action, up to and inc
 | 1.0 | TBD | DPO | ISMS Owner | Initial version |
 | 1.1 | 2026-11-27 | DPO | ISMS Owner | Adapted for Vardhaka Pay from the llm-iso27001 template (6507e6b): GDPR, CCPA and EU AI Act replaced by Indian laws (IT Act, SPDI Rules, CERT-In Directions, DPDP Act and Rules, Companies Act, TRAI commercial SMS rules) and RBI requirements passed down by contract; contractual, IP, records and privacy statements linked to the relevant policies; continuous checks |
 | 1.2 | 2026-11-27 | DPO | ISMS Owner | Link to the India regulatory overlay added |
+| 1.3 | 2026-11-27 | DPO | ISMS Owner | Reference to the automated validation script added |

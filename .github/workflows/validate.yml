@@ -1,0 +1,78 @@
+# Validates the ISMS on every change and monitors evidence freshness every week.
+#
+# Job "validate" — blocks a push or pull request if the ISMS documents become
+#   inconsistent (broken links, a risk citing an unknown control, a template
+#   Changelog row removed, a certification claim...). Freshness is evaluated
+#   as of ISMS_AS_OF_DATE, the date the fictional sample evidence describes,
+#   so the result does not change just because time passes.
+# Job "freshness" — runs the same checks with today's real date and never
+#   blocks. It shows what would be due or overdue if this were a living ISMS:
+#   continuous compliance monitoring.
+
+name: ISMS validation
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 3 * * 1" # Mondays 03:30 UTC (09:00 IST)
+
+permissions:
+  contents: read
+
+env:
+  ISMS_AS_OF_DATE: "2026-11-27"
+  PYTHONUTF8: "1"
+
+jobs:
+  validate:
+    name: Validate ISMS documents
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository (full history for the template provenance check)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Run ISMS checks (as of the sample-data date)
+        run: >
+          python scripts/validate.py
+          --today "$ISMS_AS_OF_DATE"
+          --json validation-report.json
+          --markdown "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload the JSON report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: validation-report
+          path: validation-report.json
+
+  freshness:
+    name: Evidence freshness (today's date, informational)
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run ISMS checks with today's date
+        run: |
+          echo "### Evidence freshness as of $(date -u +%F)" >> "$GITHUB_STEP_SUMMARY"
+          echo "Informational: the sample evidence describes $ISMS_AS_OF_DATE, so items become due as real time passes." >> "$GITHUB_STEP_SUMMARY"
+          python scripts/validate.py --markdown "$GITHUB_STEP_SUMMARY"

@@ -70,8 +70,8 @@ A full per-file list will be generated from git into `CONTRIBUTIONS.md` (Phase 1
 | 7 | Control mapping | All 93 Annex A controls assessed in the Statement of Applicability | ✅ Done |
 | 8 | Evidence examples | Sample log entries and records (incident, management review, internal audit, supplier review) | ✅ Done |
 | 9 | Overlays | ISO 42001 adapted; India overlay (DPDP Act, CERT-In); other overlays marked not applicable | ✅ Done |
-| 10 | Validation tooling | `scripts/validate.py` and a GitHub Actions workflow | ⏳ Next |
-| 11 | Run the ISMS | Document checks run with the AI agent; results recorded | ⬜ |
+| 10 | Validation tooling | `scripts/validate.py` and a GitHub Actions workflow | ✅ Done |
+| 11 | Run the ISMS | Document checks run with the AI agent; results recorded | ⏳ Next |
 | 12 | Documentation | `CONTRIBUTIONS.md`, architecture notes, learning guide | ⬜ |
 | 13 | Final validation and upload | All checks pass; push to GitHub after explicit approval | ⬜ |
 
@@ -92,7 +92,7 @@ A full per-file list will be generated from git into `CONTRIBUTIONS.md` (Phase 1
 - No broken internal links.
 - The Statement of Applicability lists all 93 Annex A controls.
 - `LICENSE.md` still contains the original MIT notice; `CREDITS.md` still contains every original row.
-- From Phase 10: `python scripts/validate.py` passes locally and in GitHub Actions.
+- From Phase 10: `python scripts/validate.py --today 2026-11-27` passes (22 checks) and `python -m unittest discover -s tests` passes (13 tests), locally and in GitHub Actions.
 
 ---
 
